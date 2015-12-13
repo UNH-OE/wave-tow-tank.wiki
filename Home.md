@@ -9,6 +9,6 @@ Last updated by kevan.carpenter@unh.edu 2015/11/6
 
 * [#70: Replace upper belt sliding surface](https://github.com/UNH-OE/wave-tow-tank/issues/70)
 
-** Wavemaker:** Operational for limited use. See the [issue tracker](https://github.com/UNH-OE/wave-tow-tank/labels/wavemaker) for more info.
+**Wavemaker:** Operational for limited use. See the [issue tracker](https://github.com/UNH-OE/wave-tow-tank/labels/wavemaker) for more info.
 
 **Beach:** Operational.
