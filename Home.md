@@ -12,3 +12,23 @@ Last updated by kevan.carpenter@unh.edu 2015/11/6
 **Wavemaker:** Operational for limited use. See the [issue tracker](https://github.com/UNH-OE/wave-tow-tank/labels/wavemaker) for more info.
 
 **Beach:** Operational.
+
+
+## News and announcements
+
+### 2015.10.10
+  
+* The [[Tow app|software/Tow]] has been upgraded to v0.2.0, which adds back-and-forth motion for the tow carriage. 
+
+
+### 2015.09.08
+
+* We have a new paddle for the wavemaker!
+
+### 2015.01.20
+
+* An issue tracker for the tow/wave tank is being tested. Try it out at https://github.com/UNH-OE/tow-tank/issues.
+
+### 2014.12.09
+
+* The NI 9205 and 9237 modules in the [[tow_tank:technical_info:daq_cube]] have been re-calibrated by National Instruments.
