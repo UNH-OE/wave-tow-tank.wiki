@@ -1,4 +1,4 @@
-This page lists calibration data and procedures for the tow tank instrumentation systems. 
+This page lists calibration data for the tow tank instrumentation systems. 
 
 | Device | Mfg. | Part no. | Serial no. | Last calibration | Next calibration | Data |
 |--------|--------------|----------|------------|------------------|------------------|------|
