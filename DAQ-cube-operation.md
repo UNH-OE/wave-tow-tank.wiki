@@ -47,7 +47,7 @@ Signals from bridge-based sensors—strain gages, load cells, pressure transduce
 The NI 9401 module is a TTL level digital I/O device with 100 ns resolution, capable of acquiring digital input and generating digital output. The devices 8 channels are configurable by nibble. More details can be found on National Instruments' website.
 
 
-### 9411 – Differential encoder input
+### 9411: Differential encoder input
 
 This module's main purpose is to read from the tank's linear encoder using the `carriage_pos` global virtual channel.
 
@@ -57,7 +57,7 @@ This module's main purpose is to read from the tank's linear encoder using the `
 It is recommended that software be developed for each experiment. However, there is a LabVIEW VI _Tow Tank DAQ_ that can perform basic DAQ tasks and serve as a foundation for new applications. _Tow Tank DAQ.vi_ is designed to acquire voltage or bridge measurements from channels defined as DAQmx Global Virtual Channels. Global Virtual Channels are defined in NI's Measurement and Automation Explorer.
 
 
-## [Ethernet-serial server](#ethernet-serial-server)
+## Ethernet-serial server
 
 The 8 port Ethernet-serial server in the DAQ cube provides virtual COM ports for connecting serial devices on the carriage. To see which physical connector corresponds to which COM port, look in the Windows Device Manager (hint: Press the Windows key on the keyboard and type "device manager").
 
