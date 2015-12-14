@@ -15,7 +15,7 @@ Signals from sensors on the order of volts (not mV) can be acquired via the NI 9
 1. Connect the sensor's leads to the appropriate spring terminals. Pairs for differential inputs are oriented horizontally. These terminals require a small flat-blade screwdriver to open. 
 2. Open National Instruments Measurement and Automation Explorer (NI-MAX) and look under Devices and Interfaces->Network Devices for the NI cDAQ 9188 chassis, under which you should find the appropriate module name. If there is a red X on the device icon, ensure the chassis is connected to the on-board "Ethernet 1" jack and click "Reset Chassis". 
 3. You can check that the device is measuring properly by opening "Test Panels" from the toolbar. 
-4. Set up your software application to acquire samples using the NI DAQmx driver. See [[#software]] for more details.
+4. Set up your software application to acquire samples using the NI DAQmx driver. See [software](#software) for more details.
 
 ### 9237: Bridge-based measurements
 
@@ -28,7 +28,7 @@ Signals from bridge-based sensors—strain gages, load cells, pressure transduce
 2. Connect the terminal block adapter to the 9237 module with one of the black 10-pin RJ50 cables. **Note:** Do not use standard 8-pin Ethernet patch cables with this module and its terminal blocks.
 3. Open National Instruments Measurement and Automation Explorer (NI-MAX) and look under Devices and Interfaces->Network Devices for the NI cDAQ 9188 chassis, under which you should find the appropriate module name. If there is a red X on the device icon, ensure the chassis is connected to the on-board "Ethernet 1" jack and click "Reset Chassis". 
 4. You can check that the device is measuring properly by opening "Test Panels" from the toolbar. 
-5. Set up your software application to acquire samples using the NI DAQmx driver. See [[#software]] for more details. Note that due to the 9237's internal signal conditioning, sample rates should be (and are coerced to) $50,000/n$ Hz, where $n = 1...31$.
+5. Set up your software application to acquire samples using the NI DAQmx driver. See [software](#software) for more details. Note that due to the 9237's internal signal conditioning, sample rates should be (and are coerced to) `50000/n` Hz, where `n = 1...31`.
 
 
 #### Pin connections example: Sentran load cell
@@ -54,7 +54,7 @@ This module's main purpose is to read from the tank's linear encoder using the `
 
 ## Software
 
-It is recommended that software be developed for each experiment. However, there is a LabVIEW VI //Tow Tank DAQ// that can perform basic DAQ tasks and serve as a foundation for new applications. //Tow Tank DAQ.vi// is designed to acquire voltage or bridge measurements from channels defined as DAQmx Global Virtual Channels. Global Virtual Channels are defined in NI's Measurement and Automation Explorer.
+It is recommended that software be developed for each experiment. However, there is a LabVIEW VI _Tow Tank DAQ_ that can perform basic DAQ tasks and serve as a foundation for new applications. _Tow Tank DAQ.vi_ is designed to acquire voltage or bridge measurements from channels defined as DAQmx Global Virtual Channels. Global Virtual Channels are defined in NI's Measurement and Automation Explorer.
 
 
 ## [Ethernet-serial server](#ethernet-serial-server)
