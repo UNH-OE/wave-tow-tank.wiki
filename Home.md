@@ -31,4 +31,4 @@ Last updated by Pete Bachant 2015/12/13
 
 ### 2014.12.09
 
-* The NI 9205 and 9237 modules in the [[tow_tank:technical_info:daq_cube]] have been re-calibrated by National Instruments.
+* The NI 9205 and 9237 modules in the [[DAQ cube]] have been re-calibrated by National Instruments.
