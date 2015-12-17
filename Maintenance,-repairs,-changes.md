@@ -6,10 +6,16 @@
 | 2015.11.4 | Carpenter | Repaired string pot signal line- fixed control issue|
 | 2015.09.26 | Bachant | Changed NI 9188 chassis config to use static IP address (`169.254.192.250`) to resolve [issue #64](https://github.com/UNH-OE/tow-tank/issues/64). |
 | 2015.09.24 | Bachant | Upgrade to LabVIEW 2015. |
-| 2015.09.23 | Bachant | Reduce belt engagement on wavemaker-side tensioning clamp by one tooth; no noticeable effect in treating [issue #65](https://github.com/UNH-OE/tow-tank/issues/65). |
+| 2015.09.23 | Bachant | Ran Windows Update. |
+| 2015.09.23 | Bachant | Reset belt preload; Reduce belt engagement on wavemaker-side tensioning clamp by one tooth; no noticeable effect in treating [issue #65](https://github.com/UNH-OE/tow-tank/issues/65). Resolved [#61](https://github.com/UNH-OE/tow-tank/issues/61). |
+| 2015.09.23 | Bachant | Vacuumed out timing belt housing; fixed [#62](https://github.com/UNH-OE/tow-tank/issues/62). |
 | 2015.09.08 | Rowell | [[2015 wavemaker paddle redesign]]. | 
 | 2015.03.15 | Bachant | Install V-groove casters and extended pendant cables for beach gantry; addresses [#58](https://github.com/UNH-OE/tow-tank/issues/58). |
 | 2015.02.27 | Bachant | Install optocoupler in AKD cabinet for trigger output, reversing logic. |
+| 2015.01.19 | Bachant | Control platform swept and organized. |
+| 2015.01.18 | Bachant | Two new memory modules installed in Tow Tank PC; fixes [#10](https://github.com/UNH-OE/tow-tank-issues/issues/10). |
+| 2015.01.18 | Bachant | New shaft collar installed at slave-beach end; fixes [#8](https://github.com/UNH-OE/tow-tank-issues/issues/8). |
+| 2015.01.18 | Bachant | Replaced latches on control platform computer compartment; fixes [#38](https://github.com/UNH-OE/tow-tank-issues/issues/38). |
 | 2015.01 | Bachant | Update [Tow](https://github.com/petebachant/Tow) software. |
 | January 2015 | Bachant | [[AKD external regen]]. |
 | 2015.01.19 | Bachant | Add speakers for Tow Tank PC; addresses [#42](https://github.com/UNH-OE/tow-tank-issues/issues/42). |
