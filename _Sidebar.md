@@ -3,4 +3,5 @@
     * [[General operating guidelines]]
     * [[DAQ cube operation]]
     * [Issues](https://github.com/unh-oe/wave-tow-tank/issues)
+    * [[Maintenance, repairs, changes]]
     * [Turbine test bed](https://github.com/unh-core/turbine-test-bed/wiki)
