@@ -2,12 +2,12 @@
 
 | Spec | Value |
 |------|-------|
-| Max tow velocity ((Note that this is the design spec, and that the system has only been tested in practice up to 2 m/s))  | 3 m/s  |
-| Max acceleration ((Note that this is the design spec, and that the system has only been tested in practice up to 1.5 m/s²)) | 2 m/s²  |
-| Max steady tow force ((Note that this is the design spec, and that the system has only been tested in practice up to 3500 N)) | 5400 N |
-| Carriage travel ((Note this value changes with the [[tow_tank:technical_info:yz_traverse]] installed)) | ~ 26 m |
-| Maximum onboard weight ((This value was calculated based on linear guide and belt strength. For carriage strength, refer to {{:towtank:systeminfo:darnell_tow_carriage_thesis_1996_full.pdf| Darnell (1996)}})) | 2000 N (450 lbf) |
-| Maximum pitching moment ((This value was calculated based on linear guide and belt strength. For carriage strength, refer to {{:towtank:systeminfo:darnell_tow_carriage_thesis_1996_full.pdf| Darnell (1996)}})) | 10800 Nm |
+| Max tow velocity (Note that this is the design spec, and that the system has only been tested in practice up to 2 m/s)  | 3 m/s |
+| Max acceleration (Note that this is the design spec, and that the system has only been tested in practice up to 1.5 m/s²) | 2 m/s²  |
+| Max steady tow force (Note that this is the design spec, and that the system has only been tested in practice up to 3500 N) | 5400 N |
+| Carriage travel (changes with the [[YZ traverse]] installed) | ~ 26 m |
+| Maximum onboard weight (This value was calculated based on linear guide and belt strength. For carriage strength, refer to [Darnell (1996)](https://drive.google.com/file/d/0BwMVIAlxIxfZaHg3Yl9RekltUEk/view?usp=sharing).) | 2000 N (450 lbf) |
+| Maximum pitching moment (This value was calculated based on linear guide and belt strength. For carriage strength, refer to [Darnell (1996)](https://drive.google.com/file/d/0BwMVIAlxIxfZaHg3Yl9RekltUEk/view?usp=sharing).) | 10800 Nm |
 | Levelness of master guide shaft | Within ~0.1" over entire travel (can be fine-tuned via rail mounting studs) |
 
 
