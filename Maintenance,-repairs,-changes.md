@@ -11,7 +11,7 @@
 | 2015.03.15 | Bachant | Install V-groove casters and extended pendant cables for beach gantry; addresses [#58](https://github.com/UNH-OE/tow-tank/issues/58). |
 | 2015.02.27 | Bachant | Install optocoupler in AKD cabinet for trigger output, reversing logic. |
 | 2015.01 | Bachant | Update [Tow](https://github.com/petebachant/Tow) software. |
-| January 2015 | Bachant | [[AKD external regen]] |
+| January 2015 | Bachant | [[AKD external regen]]. |
 | 2015.01.19 | Bachant | Add speakers for Tow Tank PC; addresses [#42](https://github.com/UNH-OE/tow-tank-issues/issues/42). |
 | 2015.01.19 | Bachant | Upgrade NI-DAQmx; addresses [#33](https://github.com/UNH-OE/tow-tank-issues/issues/33). |
 | 2015.01.19 | Bachant | Add Ethernet switch to [[DAQ cube]]; addresses [#24](https://github.com/UNH-OE/tow-tank-issues/issues/24). |
