@@ -50,4 +50,4 @@ It would have been nice to have the motion controller and DAQ hardware synchroni
 
 _Note: This album is incomplete._
 
-http://imgur.com/a/2bU2w
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/2bU2w"><a href="//imgur.com/a/2bU2w">2012 UNH tow tank upgrades</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
