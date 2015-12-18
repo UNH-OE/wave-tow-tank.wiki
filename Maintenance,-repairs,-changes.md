@@ -3,7 +3,8 @@
 
 | Date | Managed by | Details |
 |------|------------|---------|
-| 2015.11.4 | Carpenter | Repaired string pot signal line- fixed control issue|
+| 2015.11.04 | Carpenter | Repaired string pot signal line- fixed control issue |
+| 2015.10.10 | Bachant | _Tow_ upgraded to v0.2.0. |
 | 2015.09.26 | Bachant | Changed NI 9188 chassis config to use static IP address (`169.254.192.250`) to resolve [issue #64](https://github.com/UNH-OE/tow-tank/issues/64). |
 | 2015.09.24 | Bachant | Upgrade to LabVIEW 2015. |
 | 2015.09.23 | Bachant | Ran Windows Update. |
