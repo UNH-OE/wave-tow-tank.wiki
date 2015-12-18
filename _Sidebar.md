@@ -4,4 +4,6 @@
     * [[DAQ cube operation]]
     * [Issues](https://github.com/unh-oe/wave-tow-tank/issues)
     * [[Maintenance, repairs, changes]]
+    * [[Tow system]]
+    * [[Wavemaker]]
     * [Turbine test bed](https://github.com/unh-core/turbine-test-bed/wiki)
