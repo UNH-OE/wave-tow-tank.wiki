@@ -3,8 +3,6 @@ Welcome to the UNH wave & tow tank wiki! The tank is a 36 m long, 3.66 m wide, 2
 
 ## Status
 
-Last updated by Pete Bachant 2015/12/13
-
 **[[Tow system]]:** Not operational for speeds over 0.5 m/s. Issues to be addressed:
 
 * [#70: Replace upper belt sliding surface](https://github.com/UNH-OE/wave-tow-tank/issues/70)
