@@ -1,3 +1,10 @@
+[{{ :tow_tank:technical_info:tow_tank_overview.png?300| Figure 1: Overview of tow tank systems.}}]
+
+The tow tank was originally built in 1996. The tow tank's linear motion, control, accessories, and data acquisition systems were upgraded in 2011--2012 with funding from a DOE infrastructure grant. 
+
+[{{ :towtank:rail_closeup.jpg?direct&300|Figure 2: Linear guide shafts on master side.}}]
+
+
 ## Specifications summary
 
 | Spec | Value |
@@ -9,15 +16,6 @@
 | Maximum onboard weight (This value was calculated based on linear guide and belt strength. For carriage strength, refer to [Darnell (1996)](https://drive.google.com/file/d/0BwMVIAlxIxfZaHg3Yl9RekltUEk/view?usp=sharing).) | 2000 N (450 lbf) |
 | Maximum pitching moment (This value was calculated based on linear guide and belt strength. For carriage strength, refer to [Darnell (1996)](https://drive.google.com/file/d/0BwMVIAlxIxfZaHg3Yl9RekltUEk/view?usp=sharing).) | 10800 Nm |
 | Levelness of master guide shaft | Within ~0.1" over entire travel (can be fine-tuned via rail mounting studs) |
-
-
-## Overview
-
-[{{ :tow_tank:technical_info:tow_tank_overview.png?300| Figure 1: Overview of tow tank systems.}}]
-
-The tow tank was originally built in 1996. The tow tank's linear motion, control, accessories, and data acquisition systems were upgraded in 2011--2012 with funding from a DOE infrastructure grant. 
-
-[{{ :towtank:rail_closeup.jpg?direct&300|Figure 2: Linear guide shafts on master side.}}]
 
 
 ## Linear guides
