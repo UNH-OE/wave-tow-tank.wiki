@@ -23,9 +23,11 @@ Welcome to the UNH wave & tow tank wiki! The tank is a 36 m long, 3.66 m wide, 2
 
 * We have a new paddle for the wavemaker!
 
+
 ### 2015.01.20
 
-* An issue tracker for the tow/wave tank is being tested. Try it out at https://github.com/UNH-OE/tow-tank/issues.
+* An issue tracker for the tow/wave tank is being tested. Try it out at https://github.com/UNH-OE/wave-tow-tank/issues.
+
 
 ### 2014.12.09
 
