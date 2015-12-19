@@ -1,4 +1,4 @@
-The UNH wavemaker is a flapper-style system driven by a hydraulic ram. For operating instructions, see [[Wavemaker operation]].
+The UNH wavemaker is a flapper-style system driven by a hydraulic ram. For operating instructions, see the [[wavemaker operation]] page.
 
 
 ## Specifications summary
