@@ -1,8 +1,6 @@
 ![Overview of the tow tank systems](http://i.imgur.com/y0xwOat.jpg)
 
-The tow tank was originally built in 1996. The tow tank's linear motion, control, accessories, and data acquisition systems were upgraded in 2011--2012 with funding from a DOE infrastructure grant. 
-
-[{{ :towtank:rail_closeup.jpg?direct&300|Figure 2: Linear guide shafts on master side.}}]
+The tow tank was originally built in 1996. The tow tank's linear motion, control, accessories, and data acquisition systems were upgraded in 2011--2012 with funding from a DOE infrastructure grant.
 
 
 ## Specifications summary
@@ -22,7 +20,7 @@ The tow tank was originally built in 1996. The tow tank's linear motion, control
 
 The linear guide system consists of Thomson 1.25" 440C stainless steel linear linear shafts and Thomson Super Smart Self-Aligning Linear Bearings. The shafts are mounted via grade 5 3/8"-24 threaded rods. Mounting holes for the threaded rod were drilled into the existing slave-side aluminum angle, while on the master side custom steel angles were added. These angles were mounted to the existing steel mounting pads via custom tubular adapter blocks. This mounting configuration means the linear shafts are adjustable in all 3 dimensions for fine tuning of rail straightness and levelness.
 
-[{{ :towtank:systeminfo:carriage_decking_layout.png?direct&300|Figure 3: Carriage decking layout.}}]
+![Linear guide shafts on the master side](http://i.imgur.com/3ZMbxBp.jpg)
 
 
 ## Carriage
@@ -34,6 +32,10 @@ The carriage is a modified version of the original. The previous design used pla
 The carriage is also covered in ThruFlow decking. The pieces are labeled and installed according to Figure 3.
 
 A secondary carriage---the [[YZ traverse]]---is also available for automatically positioning devices in the y- and z-directions.
+
+![Carriage decking layout](http://i.imgur.com/zh7QZPR.png)
+
+**Figure 3:** Carriage decking layout.
 
 
 ## Motion and control system
