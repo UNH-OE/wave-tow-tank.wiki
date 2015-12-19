@@ -1,4 +1,4 @@
-Welcome to the UNH wave & tow tank wiki! The tank is a 36 m long, 3.66 m wide, 2.44 m deep facility capable of towing and generating waves. See [[technical info]] for more details on the system capabilities. For information regarding operation, please see [[general operating guidelines]].
+Welcome to the UNH wave & tow tank wiki! The tank is a 36 m long, 3.66 m wide, 2.44 m deep facility capable of towing and generating waves. See the individual system pages, e.g., [[tow system]] and [[wavemaker]], for more details on the system capabilities. For information regarding operation, please see [[general operating guidelines]].
 
 
 ## Status
