@@ -31,10 +31,14 @@ This page is a log of maintenance, repairs, and changes made to the wave/tow tan
 
 ## 2014
 
-| Date | Performed by | Details |
+| Date | Managed by | Details |
 |------|--------------|---------|
+| 2014.10.30 | Bachant | Tow carriage (S700) drive parameters changed for smoother motion. See [this commit](https://github.com/UNH-OE/wave-tow-tank/commit/c0e5b8ab75bbeb16f43e81e7dca212a9df1e3796) for details. |
 | 2014 Fall--Winter | McLeod et al. | [[2014 beach mesh replacement]]. |
-| 2014.07.22 | McLeod (added by MW)| Hinge plate for the flapper was ground and painted (with epoxy paint?) before refilling the tank. |
+| 2014.07 | McLeod? | Changes made to improve water quality. Note that these changes have not been documented. |
+| 2014.07.22 | McLeod | Hinge plate for the flapper was ground and painted (with epoxy paint?) before refilling the tank. |
+| 2014.07.08 | McLeod | Wave Paddle was removed. Contractor (Badger Rand) will not be able to lift paddle back in using same equipment/technique due to its weight. The vertical support beam for the horizontal bridge/beam for hydraulic ram was also removed, revealing a dip (incomplete pour) in the concrete that will need to be fixed before a re-installation.  |
 | 2014.06.01 | Bachant | Sprayed down linear shafts with WD-40 and moved carriage along path. Noticed some rust on linear shafts. |
 | 2014.03.06 | Bachant | Greased linear bearings. Slave-beach side grease fitting needs replacing. Also noticed creaking from carriage along path. Shafts should probably be realigned. |
+| 2014.02.21        | Bachant       | Wavemaker PC removed. Obsolete NI PCI DAQ boards removed. Desk wiring reorganized.                                                                                                                                                                                                                                                               |
 | 2014.02.17 | Bachant | Reset belt preload. Replaced missing ball from, cleaned, and greased master-wavemaker side carriage linear bearing. Applied UHMW tape to bottom of tensioning clamp bracket. |
