@@ -78,6 +78,7 @@ This page is a log of maintenance, repairs, and changes made to the wave/tow tan
 _Note: This table is incomplete._
 
 | Date | Performed by | Details |
+|------|--------------|---------|
 | 2011 | McLeod | Back beach mesh replaced. Cost: $1338.26. |
 | 2010 | Bachant | Drive cable fell off and wrapped around driveshaft during turbine testing. Cable replaced. UHMW guards designed to keep cable from falling off pulley. Plastic pulleys and bearings replaced. Various cable conduit clamp anchors replaced that were ripped up by cable. |
 | 2009 | McLeod | All mesh replaced. Cost: $8961.44 |
