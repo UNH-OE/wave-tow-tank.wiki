@@ -42,3 +42,23 @@ This page is a log of maintenance, repairs, and changes made to the wave/tow tan
 | 2014.03.06 | Bachant | Greased linear bearings. Slave-beach side grease fitting needs replacing. Also noticed creaking from carriage along path. Shafts should probably be realigned. |
 | 2014.02.21        | Bachant       | Wavemaker PC removed. Obsolete NI PCI DAQ boards removed. Desk wiring reorganized.                                                                                                                                                                                                                                                               |
 | 2014.02.17 | Bachant | Reset belt preload. Replaced missing ball from, cleaned, and greased master-wavemaker side carriage linear bearing. Applied UHMW tape to bottom of tensioning clamp bracket. |
+
+
+## 2013
+
+| Date | Performed by | Details |
+|------|--------------|---------|
+| 2013.12.02 | Rowell  | Water services (Wesley East 2-1390) contacted to open discussion and resolve water quality issues. |
+| 2013.11.21 | Bachant | Linear shafts wiped down with WD-40. |
+| 2013.11.20 | Bachant | S700 (tow axis) servo drive replaced with new unit under warranty due to power board failure. |
+| 2013.09.10 | Bachant | DAQ cube downsized and reconfigured to mount to the side of the on-board electronics cabinet.                                                                                                                                                                                                                                    |
+| 2013.08.17        | Bachant       | Wave staff signal conditioner removed from tow tank platform desk and stored on shelf with older wave staffs.                                                                                                                                                                                                                                    |
+| 2013.08.16        | Bachant       | Moxa IA515A Ethernet serial server/switch added to tow controller cabinet to allow tuning S700 drive from Tow Tank PC.                                                                                                                                                                                                                           |
+| 2013.08.12 | Bachant | {{:tow_tank:2013.08.12_bachant_tow_tank_pc_not_booting.pdf|Tow tank PC not booting}} |
+| 2013.08.07 | UNH pool services | Sodium bicarbonate spill by UNH pool services. Some pitting to rail occurred. |
+| 2013.07.31 | Bachant | 80/20 cable carrier mounting extrusion hardware replaced. |
+| 2013.06 | Rowell | {{:tow_tank:2013.06_rowell_wavemaker_work_performed.pdf|Wavemaker system behaving erratically}} Repairs to wavemaker, offset amplifier eliminated, LabVIEW VIs changed. |
+| 2013.04.05        | Bachant       | ACS UDMLC 2/4-axis universal stepper/servo drive added to on-board electronics cabinet with its main purpose being to drive the YZ traverse's stepper motors. Controller software rewritten to accommodate these two extra axes. Controller firmware and SpiiPlus updated to 2.20.  
+| 2013.03.02 | Bachant | Linear shafts wiped down with WD-40. |
+| 2013.03 | Tuttle | Wavemaker hydraulic reservoir leaking. Gaskets replaced. |
+| 2013.01 | Bachant | [[YZ traverse]] redesigned and rebuilt.                                                                                                                                                                                                                                                                             |
