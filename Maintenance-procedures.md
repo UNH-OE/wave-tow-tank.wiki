@@ -14,7 +14,7 @@ This section includes instructions for setting belt preload. BrecoFlex recommend
 
 Using 6200 N as our target preload, we can calculate the necessary belt elongation by using the belt spring constant, 2358 N/in:
 
-\[ \Delta x = 6200/2358 = 2.63 \text{ in.} \]
+![\Delta x = 6200/2358 = 2.63 \text{ in.}](http://mathurl.com/h4hxa2j.png)
 
 Since the belt tensioner assembly consists of two clamps, this means each clamp should be pulled towards the center of the assembly 1.31 in, starting with a slack belt. Note that to start the threads on the tensioning clamps, a bar clamp may be necessary.
 
