@@ -7,7 +7,7 @@ There is an electronics cabinet mounted to the tow carriage that houses various 
 
 ## AC power outlets
 
-The on-board AC power capacities are:
+The onboard AC power capacities are:
 
 | Voltage | Amperage | 
 |---------|----------|
