@@ -34,5 +34,5 @@ This page contains info for operating the wave/tow tank systems. Please read thi
 
 * [[Tow system operation]]
 * [[Wavemaker operation]]
-* [[DAQ cube operation]]
+* [[DAQ system operation]]
 * [[Beach operation]]
