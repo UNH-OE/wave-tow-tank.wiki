@@ -3,7 +3,9 @@ This page describes the operation of the [[wavemaker]], which can generate regul
 
 ## Turning everything on
 
-[{{ :towtank:systeminfo:power_disconnects.png?&300|Figure 1: Power disconnects.}}]
+![power_disconnects](https://cloud.githubusercontent.com/assets/4604869/11914327/a12b186a-a64b-11e5-84ce-a35d23ee1d53.png)
+
+**Figure 1:** Power disconnects.
 
 The following is a quick step-by-step guide to getting the wavemaker system powered-on and ready to operate:
 
@@ -14,11 +16,13 @@ The following is a quick step-by-step guide to getting the wavemaker system powe
 
 ## Using the _MakeWaves_ application
 
-[{{ :tow_tank:operation:makewaves_mainwindow.png?300|Figure 2: //MakeWaves// application.}}]
+![makewaves_mainwindow](https://cloud.githubusercontent.com/assets/4604869/11914326/92c01f0a-a64b-11e5-8909-99ff2a7c1bcf.png)
+
+**Figure 2:** _MakeWaves_ application main window.
 
 _Note: This application is still in [development](https://github.com/petebachant/MakeWaves/wiki), and has not been validated against experimental measurements, so use with caution._
 
-To start the application, click the MakeWaves icon ({{:tow_tank:software:makewaves_icon.png?direct&16|}}) on the Windows taskbar, select the desired wave parameters, and click "Start".
+To start the application, click the MakeWaves icon (<img src="https://cloud.githubusercontent.com/assets/4604869/11914331/b77c4184-a64b-11e5-97b3-b5dd8a354e8e.png" width="16px">) on the Windows taskbar, select the desired wave parameters, and click "Start".
 
 Please report any bugs or feature requests at https://github.com/petebachant/MakeWaves/issues.
 
