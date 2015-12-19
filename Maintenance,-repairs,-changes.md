@@ -27,3 +27,14 @@ This page is a log of maintenance, repairs, and changes made to the wave/tow tan
 | 2015.01.19 | Bachant | Upgrade SolidWorks to 2014; addresses [#32](https://github.com/UNH-OE/tow-tank-issues/issues/32). |
 | 2015.01.19 | Bachant | Reorganize boxes on control platform shelves using plastic bins; addresses [#41](https://github.com/UNH-OE/tow-tank-issues/issues/41). |
 | 2015.01.18 | Bachant | Add uninterruptible power supply (UPS) for Tow Tank PC; addresses [#6](https://github.com/UNH-OE/tow-tank-issues/issues/6). |
+
+
+## 2014
+
+| Date | Performed by | Details |
+|------|--------------|---------|
+| 2014 Fall--Winter | McLeod et al. | [[2014 beach mesh replacement]]. |
+| 2014.07.22 | McLeod (added by MW)| Hinge plate for the flapper was ground and painted (with epoxy paint?) before refilling the tank. |
+| 2014.06.01 | Bachant | Sprayed down linear shafts with WD-40 and moved carriage along path. Noticed some rust on linear shafts. |
+| 2014.03.06 | Bachant | Greased linear bearings. Slave-beach side grease fitting needs replacing. Also noticed creaking from carriage along path. Shafts should probably be realigned. |
+| 2014.02.17 | Bachant | Reset belt preload. Replaced missing ball from, cleaned, and greased master-wavemaker side carriage linear bearing. Applied UHMW tape to bottom of tensioning clamp bracket. |
