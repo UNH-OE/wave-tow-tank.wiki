@@ -1,6 +1,4 @@
-_This page is a stub and needs expansion._
-
-_Upload and link to original design thesis here._
+_TODO: Upload and link to original design thesis here._
 
 For beach operating procedure see [[Beach operation]].
 
