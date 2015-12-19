@@ -1,3 +1,5 @@
+This page is a log of maintenance, repairs, and changes made to the wave/tow tank systems. See [[maintenance procedures]] for instructions for common maintenance tasks.
+
 
 ## 2015
 
