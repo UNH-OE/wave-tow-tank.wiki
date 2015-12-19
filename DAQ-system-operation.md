@@ -1,4 +1,4 @@
-This page contains instructions for acquiring data via the tank's various data acquisition systems. Before attempting to operate any systems, please read the [[general operating guidelines]].
+This page contains instructions for acquiring data via the tank's [[DAQ system]]. Before attempting to operate any systems, please read the [[general operating guidelines]].
 
 
 ## NI CompactDAQ chassis/modules
