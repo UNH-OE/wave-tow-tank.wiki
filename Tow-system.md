@@ -71,9 +71,9 @@ The tow controller cabinet, designed and built by Minarik, contains the (ACS NTM
 A Renishaw LM10 linear encoder is mounted to the carriage, which reads pulses from a magnetic tape on the master-side linear guide mounting angles. The encoder can be connected directly to the S700 (tow) drive for secondary feedback, or used to measure carriage position with the DAQ cube's 9411 module. The encoder outputs an RS-422 A-quad-B signal with 10 micrometer resolution.
 
 
-## On-board accessories
+## Onboard accessories
 
-There is an electronics cabinet on the tow carriage containing various network connections, AC power outlets, and additional motor drive interfaces. For more details, see [[on-board accessories]].
+There is an electronics cabinet on the tow carriage containing various network connections, AC power outlets, and additional motor drive interfaces. For more details, see [[onboard accessories]].
 
 
 ## Data acquisition
