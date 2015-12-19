@@ -62,3 +62,28 @@ This page is a log of maintenance, repairs, and changes made to the wave/tow tan
 | 2013.03.02 | Bachant | Linear shafts wiped down with WD-40. |
 | 2013.03 | Tuttle | Wavemaker hydraulic reservoir leaking. Gaskets replaced. |
 | 2013.01 | Bachant | [[YZ traverse]] redesigned and rebuilt.                                                                                                                                                                                                                                                                             |
+
+
+## 2012
+
+| Date | Performed by | Details |
+|------|--------------|---------|
+| 2012 | Bachant | [[2012 DOE grant upgrades]] -- major changes to [[tow system]], [[DAQ system]], and [[on-board accessories]]. |
+| 2012.10 | Bachant | [Turbine test bed](https://github.com/UNH-CORE/turbine-test-bed/wiki) version 2 finished. |
+| 2012.10 | Bachant | First iteration of [[YZ traverse]] built (only had 5 ft of horizontal travel; no vertical). |
+
+
+## 2011 and earlier
+
+_Note: This table is incomplete._
+
+| Date | Performed by | Details |
+| 2011 | McLeod | Back beach mesh replaced. Cost: $1338.26. |
+| 2010 | Bachant | Drive cable fell off and wrapped around driveshaft during turbine testing. Cable replaced. UHMW guards designed to keep cable from falling off pulley. Plastic pulleys and bearings replaced. Various cable conduit clamp anchors replaced that were ripped up by cable. |
+| 2009 | McLeod | All mesh replaced. Cost: $8961.44 |
+| 2007 | McLeod | All mesh replaced. Cost: $8847.60. |
+| 2002 | McLeod | All mesh replaced. Cost: $7005.12. |
+| :question: | :question: | The original wavemaker software was rewritten in LabVIEW as part of (?)'s thesis. |
+| :question: | :question: | A control system was attempted using a quadrature encoder with a pulley driven by the cable. This system was unsuccessful and manual positioning was still employed. |
+| :question: | :question: | Tow system motor drive replaced with a Yaskawa V7. |
+| 1996 | Darnell | Original tow system design and build. |
