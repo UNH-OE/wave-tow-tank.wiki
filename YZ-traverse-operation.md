@@ -45,8 +45,8 @@ The two axes in the ACS controller are defined as `y` and `z`. Units are in mete
 
 The following motion parameters have been found to provide a good balance between speed, accuracy, and vibration:
 
-|  | `y` | `z` |
-|--|-----|-----|
+|    | `y` | `z` |
+|----|-----|-----|
 | **`VEL`** | `0.015` | `0.015` |
 | **`ACC`** | `100` | `100` |
 | **`DEC`** | `100` | `100` |
