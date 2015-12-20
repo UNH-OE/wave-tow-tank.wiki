@@ -5,10 +5,10 @@ This page provides guidelines for designing effective and time-efficient wave/to
 Having a well-defined test plan is crucial for efficient use of the tank facility and instrumentation. Prospective users should:
 
 1. Formulate a matrix of test parameters for the experiment. Think about what data/files the experiment should produce.
-1. Assess the feasibility of the experiment. Check parameters against the [[tow_tank:technical_info:start|system specifications]] to ensure safe operation.
+1. Assess the feasibility of the experiment. Check parameters against the [[tow system]] and/or [[wavemaker]] system specs to ensure safe operation.
 1. Develop preliminary mechanical and electrical designs.
 1. Obtain approval from an administrator to perform the experiment.
-1. Estimate the total time required and [[:tow_tank:scheduling|schedule]] a time.
+1. Estimate the total time required and a time. See [[Scheduling]].
 
 
 ### Example
