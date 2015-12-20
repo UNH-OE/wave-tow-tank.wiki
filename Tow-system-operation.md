@@ -2,7 +2,7 @@ This section provides instructions on operating the tow carriage motion system. 
 
 ---
  
-**CAUTION:** Before considering towing, check on the [[tow_tank:|main Tow & wave tank page]] whether the tow system is operational, and whether there are maintenance issues that need to be addressed. Users will be held liable if tank status or maintenance issues are ignored and this results in damage.
+**CAUTION:** Before considering towing, check the [[tow system status|Home#Status]] whether the tow system is operational, and whether there are maintenance issues that need to be addressed. Users will be held liable if tank status or maintenance issues are ignored and this results in damage.
 
 **WARNING:** Before initiating motion, always check that the carriage path is free from obstructions, and that position targets are within the limits. Failure to do so could result in severe damage to the system, injury, or death.
 
