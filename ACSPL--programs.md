@@ -46,7 +46,7 @@ STOP
 
 ## Move y- and z-axes in a circular arc
 
-This program moves the y- and z-axes in a clockwise cyclic circular arc motion until the variable ''move = 0'', then moves them back to (0, 0).
+This program moves the y- and z-axes in a clockwise cyclic circular arc motion until the variable `move == 0`, then moves them back to (0, 0).
 
 ```fortran
 GLOBAL move
