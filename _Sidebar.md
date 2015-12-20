@@ -4,6 +4,7 @@
     * [[Tow system]]
     * [[Wavemaker]]
     * [[DAQ system]]
+    * [[Onboard accessories]]
     * [Issues](https://github.com/unh-oe/wave-tow-tank/issues)
     * [[Maintenance, repairs, changes]]
     * [[Software]]
