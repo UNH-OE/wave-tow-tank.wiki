@@ -1,4 +1,4 @@
-This page provides guidelines for designing effective tow/wave tank experiments.
+This page provides guidelines for designing effective and time-efficient wave/tow tank experiments.
 
 ## Developing a test plan
 
