@@ -1,6 +1,6 @@
 ![Overview of the tow tank systems](http://i.imgur.com/y0xwOat.jpg)
 
-The tow tank was originally built in 1996. The tow tank's linear motion, control, accessories, and data acquisition systems were upgraded in 2011--2012 with funding from a DOE infrastructure grant.
+The tow tank was originally built in 1996. The tow tank's linear motion, control, accessories, and data acquisition systems were upgraded in 2011--2012 with funding from a DOE infrastructure grant. For operating instructions, see [[Tow system operation]].
 
 
 ## Specifications summary
