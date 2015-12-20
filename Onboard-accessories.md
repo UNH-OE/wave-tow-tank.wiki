@@ -1,8 +1,12 @@
-[{{ :tow_tank:technical_info:cable_carrier.jpg?direct&200|Figure 1: Cable carrier connection at the carriage.}}]
-
-[{{ :towtank:systeminfo:power_disconnects.png?direct&300|Figure 2: Power disconnects.}}]
-
 There is an electronics cabinet mounted to the tow carriage that houses various accessories and provides connections for 120 and 240 VAC power outlets, Ethernet data network, and Internet. All cables are run through the cable carrier on the far side of the tank, shown in Figure 1. 
+
+![Cable carrier connection](http://i.imgur.com/KA5qcAT.jpg)
+
+**Figure 1:** Cable carrier connection at the carriage.
+
+![Power disconnects](https://cloud.githubusercontent.com/assets/4604869/11914327/a12b186a-a64b-11e5-84ce-a35d23ee1d53.png)
+
+**Figure 2:** Power disconnects.
 
 
 ## AC power outlets
