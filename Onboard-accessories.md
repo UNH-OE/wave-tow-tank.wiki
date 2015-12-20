@@ -4,10 +4,6 @@ There is an electronics cabinet mounted to the tow carriage that houses various 
 
 **Figure 1:** Cable carrier connection at the carriage.
 
-![Power disconnects](https://cloud.githubusercontent.com/assets/4604869/11914327/a12b186a-a64b-11e5-84ce-a35d23ee1d53.png)
-
-**Figure 2:** Power disconnects.
-
 
 ## AC power outlets
 
@@ -19,6 +15,10 @@ The onboard AC power capacities are:
 | 240 VAC (single-phase) | 20 amps |
 
 These outlets are protected by GFCI breakers located inside the cabinet. Disconnects for these outlets are located on the far tank wall at the wave maker end, shown in Figure 2.
+
+![Power disconnects](https://cloud.githubusercontent.com/assets/4604869/11914327/a12b186a-a64b-11e5-84ce-a35d23ee1d53.png)
+
+**Figure 2:** Power disconnects.
 
 
 ## Ethernet jacks
@@ -34,7 +34,7 @@ These outlets are protected by GFCI breakers located inside the cabinet. Disconn
 
 ## Jog pendant
 
-There is a jog pendant connected to the cabinet that allows an operator to move the carriage while on-board. The pendant can be activated from the //Tow// application, or by running buffer 5 in the motion controller. Instructions are detailed in [[tow_tank:operation:tow_system|tow system operation]].
+There is a jog pendant connected to the cabinet that allows an operator to move the carriage while on-board. The pendant can be activated from the _Tow_ application, or by running buffer 5 in the motion controller. Instructions are detailed in [[Tow system operation]].
 
 
 ### Wiring
