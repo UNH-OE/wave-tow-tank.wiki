@@ -1,0 +1,1 @@
+![carriage decking layout](https://camo.githubusercontent.com/f93caa94495cb632a26ff22c7dfa51b4937525a1/687474703a2f2f692e696d6775722e636f6d2f7a6837515a50522e706e67)
