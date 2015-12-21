@@ -71,7 +71,7 @@ All values calculated using BrecoFlex literature.
 
 ### Tow controller cabinet
 
-The tow controller cabinet, designed and built by Minarik, contains the (ACS NTM) main motion controller, S700 (tow servo) drive, and various safety relays. Later a Moxa IA5150A serial server was added (see [[tow_tank:changes:start]] for details) to allow tuning the S700 drive via RS232 from the Tow Tank PC. 
+The tow controller cabinet, designed and built by Minarik, contains the (ACS NTM) main motion controller, S700 (tow servo) drive, and various safety relays. Later a Moxa IA5150A serial server was added (see [[maintenance, repairs, changes]] for details) to allow tuning the S700 drive via RS232 from the Tow Tank PC. 
 
 
 ### Linear encoder
