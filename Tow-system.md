@@ -52,7 +52,7 @@ The tow motion is actuated by a Kollmorgen AKM82 servomotor through a 10:1 gearb
 
 The motor is powered by a Kollmorgen S700 servo drive, which is controlled over the EtherCAT fieldbus by an ACS NTM 8-axis network master motion controller. 
 
-The belt runs through two nearly identical custom-designed pulley housings on each end, with a sectioned timing belt housing in between. All belt sliding surfaces are covered with 0.020" thick self-adhesive [[https://en.wikipedia.org/wiki/Ultra-high-molecular-weight_polyethylene|UHMW]] plastic. The adhesive is a pressure sensitive heavy duty acrylic.
+The belt runs through two nearly identical custom-designed pulley housings on each end, with a sectioned timing belt housing in between. All belt sliding surfaces are covered with 0.020" thick self-adhesive [UHMW](https://en.wikipedia.org/wiki/Ultra-high-molecular-weight_polyethylene) plastic. The adhesive is a pressure sensitive heavy duty acrylic.
 
 The belt is tensioned by a tensioning assembly consisting of a base plate, joining bracket that attaches to the carriage, and two BrecoFlex tensioning clamp assemblies. 
 
