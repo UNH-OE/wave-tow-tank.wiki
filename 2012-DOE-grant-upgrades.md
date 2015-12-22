@@ -1,6 +1,6 @@
 _This page is still missing some information, but will get finished eventually. -- Pete_
 
-In 2012, the tow tank's linear guide, motion, control, and data acquisition systems were upgraded. Funding for equipment was provided by an infrastructure grant from the US DOE. 
+In 2012, the [[tow system]]'s linear guide, motion, control, and data acquisition systems were upgraded. Funding for equipment was provided by an infrastructure grant from the US DOE. 
 
 
 ## Problems addressed
