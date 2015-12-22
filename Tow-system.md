@@ -35,7 +35,10 @@ The linear guide system consists of Thomson 1.25" 440C stainless steel linear li
 
 ## Carriage
 
-[{{ :towtank:systeminfo:carriage_turbine_testing.png?direct&300|Figure 4: Tow carriage with turbine test bed and [[YZ traverse]] installed.}}]
+<a href="https://cloud.githubusercontent.com/assets/4604869/11964162/bad6981e-a8b9-11e5-8bf3-5d253f2ecbc9.png">
+<img src="https://cloud.githubusercontent.com/assets/4604869/11964162/bad6981e-a8b9-11e5-8bf3-5d253f2ecbc9.png"
+align="right", alt="Carriage with turbine test bed and YZ traverse installed", width="400px">
+</a>
 
 The carriage is a modified version of the original. The previous design used plastic wheels, which were cut off, and various parts were designed to mount the pillow block linear bearings. 
 
