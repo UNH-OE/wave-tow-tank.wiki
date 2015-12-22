@@ -42,13 +42,9 @@ align="right", alt="Carriage with turbine test bed and YZ traverse installed", w
 
 The carriage is a modified version of the original. The previous design used plastic wheels, which were cut off, and various parts were designed to mount the pillow block linear bearings. 
 
-The carriage is also covered in ThruFlow decking. The pieces are labeled and installed according to Figure 3.
+The carriage is also covered in ThruFlow decking. The pieces are numbered and installed according to the [[carriage decking layout]].
 
 A secondary carriage---the [[YZ traverse]]---is also available for automatically positioning devices in the y- and z-directions.
-
-![Carriage decking layout](http://i.imgur.com/zh7QZPR.png)
-
-**Figure 3:** Carriage decking layout.
 
 
 ## Motion and control system
