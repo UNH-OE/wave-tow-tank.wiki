@@ -14,7 +14,7 @@ In 2012, the tow tank's linear guide, motion, control, and data acquisition syst
 
 ### Linear guides
 
-<a href="http://i.imgur.com/3ZMbxBp.jpg"><img src="http://i.imgur.com/3ZMbxBp.jpg" align="right" width="350px"></a>
+<a href="http://i.imgur.com/3ZMbxBp.jpg"><img src="http://i.imgur.com/3ZMbxBp.jpg" align="right" width="300px"></a>
 
 The linear guide system was based around Thomson 1.25" diameter 440C stainless steel shafts. Existing quasi-level surfaces were used for mounting/adaptation to keep cost down, since a quote from [Oasis Alignment](http://www.oasisalignment.com/mechanical-services/) for installing new level surfaces with the shafts went into the $85k range. We also saved money by doing the work ourselves (Wosnik's students Bachant and Lyon). The shafts are mounted on threaded studs in oversized holes to allow for adjustment in all directions--a concept borrowed from Saint Anthony Falls Lab (SAFL). 
 
