@@ -1,6 +1,7 @@
-_This page is still missing quite a bit of information, but will get finished eventually. -- Pete_
+_This page is still missing some information, but will get finished eventually. -- Pete_
 
 In 2012, the tow tank's linear guide, motion, control, and data acquisition systems were upgraded. Funding for equipment was provided by an infrastructure grant from the US DOE. 
+
 
 ## Problems addressed
 
@@ -13,12 +14,17 @@ In 2012, the tow tank's linear guide, motion, control, and data acquisition syst
 
 ### Linear guides
 
-The linear guide system was based around Thomson 1.25" diameter 440C stainless steel shafts. Existing quasi-level surfaces were used for mounting/adaptation to keep cost down, since a quote from [Oasis Alignment](http://www.oasisalignment.com/mechanical-services/) for installing new level surfaces with the shafts went into the $85k range. We also saved money by doing the work ourselves (Wosnik's students Bachant and Lyon). The shafts are mounted on threaded studs in oversized holes to allow for adjustment in all directions---a concept borrowed from Saint Anthony Falls Lab (SAFL). 
+The linear guide system was based around Thomson 1.25" diameter 440C stainless steel shafts. Existing quasi-level surfaces were used for mounting/adaptation to keep cost down, since a quote from [Oasis Alignment](http://www.oasisalignment.com/mechanical-services/) for installing new level surfaces with the shafts went into the $85k range. We also saved money by doing the work ourselves (Wosnik's students Bachant and Lyon). The shafts are mounted on threaded studs in oversized holes to allow for adjustment in all directions--a concept borrowed from Saint Anthony Falls Lab (SAFL). 
 
 
 ### Carriage
 
-To accomodate the new linear shafts, Thomson pillow block linear bearings had to be installed at the four corners of the existing carriage. This was accomplished by cutting off the old hardware square with the carriage edges, installing custom designed adapter blocks on the master (longer, with 6" x 6" beam) side, and installing custom fabricated brackets on the slave side. The slave side brackets are attached to an 80/20 1530 extrusion, which is clamped to the carriage with 3 custom designed clamp assemblies. The pillow blocks mount to the slave side brackets in slots with the screws loose, to allow for deviations in parallelism between the master and slave shafts.
+To accommodate the new linear shafts, Thomson pillow block linear bearings had to be installed at the four corners of the existing carriage. This was accomplished by cutting off the old hardware square with the carriage edges, installing custom designed adapter blocks on the master (longer, with 6" x 6" beam) side, and installing custom fabricated brackets on the slave side. The slave side brackets are attached to an 80/20 1530 extrusion, which is clamped to the carriage with 3 custom designed clamp assemblies. The pillow blocks mount to the slave side brackets in slots with the screws loose, to allow for deviations in parallelism between the master and slave shafts in the cross-tank direction.
+
+
+### Motion and control
+
+The 0.25 inch diameter wire rope was replaced with a 10 cm wide steel-reinforced ATL 20 timing belt. This belt runs through a custom-designed housing with symmetrical pulley housings at each end, driven at the wavemaker side. The drive pulley is mated to a Kollmorgen AKM82 servo motor via a 10:1 gearbox, which is powered by a Kollmorgen S700 servo drive. The drive is commanded by an ACS NTM standalone 8-axis EtherCAT master controller. This setup now allows for precise closed-loop control of the carriage's position and velocity, along with increasing maximum acceleration by over an order of magnitude to 2 m/s<sup>2</sup>, which is very important considering the relatively short tank length.
 
  
 ## Budget
@@ -26,10 +32,7 @@ To accomodate the new linear shafts, Thomson pillow block linear bearings had to
 See the [budget overview spreadsheet](https://docs.google.com/spreadsheets/d/10cgYcP_G-zrF-qo37Kj79_oJbZZ0YOHPL8fwyNYD0Sg/edit?usp=sharing).
 
 
-### Quotes and invoices
-
-
-## CAD data
+## CAD
 
 * [2D manufacturing drawing package](https://drive.google.com/file/d/0BwMVIAlxIxfZa3NiRGpKaGNibEE/edit?usp=sharing)
 
@@ -38,7 +41,7 @@ See the [budget overview spreadsheet](https://docs.google.com/spreadsheets/d/10c
 
 ### Drive member
 
-I probably would have opted for a rack and roller pinion system to drive the carriage rather than a belt, for the stiffest drive system possible. This would have costed around $15k or so---a little more than the belt, but not too bad. The motor and drive would have to be attached to the carriage, which would take up quite a bit of space and add a bit of mass, but it might be worth it in the future, especially for towing objects that impart oscillatory forces, e.g., cross-flow turbines.
+I probably would have opted for a rack and roller pinion system to drive the carriage rather than a belt, for the stiffest drive system possible. This would have costed around $15k or so--a little more than the belt, but not too bad. The motor and drive would have to be attached to the carriage, which would take up quite a bit of space and add a bit of mass, but it might be worth it in the future, especially for towing objects that impart oscillatory forces, e.g., cross-flow turbines.
 
 
 ### DAQ hardware
