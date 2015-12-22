@@ -26,9 +26,11 @@ The tow tank was originally built in 1996. The tow tank's linear motion, control
 
 ## Linear guides
 
-The linear guide system consists of Thomson 1.25" 440C stainless steel linear linear shafts and Thomson Super Smart Self-Aligning Linear Bearings. The shafts are mounted via grade 5 3/8"-24 threaded rods. Mounting holes for the threaded rod were drilled into the existing slave-side aluminum angle, while on the master side custom steel angles were added. These angles were mounted to the existing steel mounting pads via custom tubular adapter blocks. This mounting configuration means the linear shafts are adjustable in all 3 dimensions for fine tuning of rail straightness and levelness.
+<a href="http://i.imgur.com/3ZMbxBp.jpg">
+<img src="http://i.imgur.com/3ZMbxBp.jpg" width="400px" align="right" alt="Master-side linear shaft detail.">
+</a>
 
-![Linear guide shafts on the master side](http://i.imgur.com/3ZMbxBp.jpg)
+The linear guide system consists of Thomson 1.25" 440C stainless steel linear linear shafts and Thomson Super Smart Self-Aligning Linear Bearings. The shafts are mounted via grade 5 3/8"-24 threaded rods. Mounting holes for the threaded rod were drilled into the existing slave-side aluminum angle, while on the master side custom steel angles were added. These angles were mounted to the existing steel mounting pads via custom tubular adapter blocks. This mounting configuration means the linear shafts are adjustable in all 3 dimensions for fine tuning of rail straightness and levelness.
 
 
 ## Carriage
