@@ -1,3 +1,5 @@
+<img align="right" width="50%" src="https://cloud.githubusercontent.com/assets/4604869/12797921/8a88d756-ca94-11e5-8593-653e9aeee5bf.png">
+
 ## 3D models
 
 * [Tow tank w/carriage (SolidWorks 2014 part, 47.4 MB)](https://drive.google.com/file/d/0BwMVIAlxIxfZUGdtbHVSLVQ1dlU/view?usp=sharing)
