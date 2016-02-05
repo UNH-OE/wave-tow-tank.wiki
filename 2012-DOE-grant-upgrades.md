@@ -26,7 +26,7 @@ To accommodate the new linear shafts, Thomson pillow block linear bearings had t
 
 ### Motion and control
 
-The 0.25 inch diameter wire rope was replaced with a 10 cm wide steel-reinforced ATL 20 timing belt. This belt runs through a custom-designed housing with symmetrical pulley housings at each end, driven at the wavemaker side. The drive pulley is mated to a Kollmorgen AKM82 servo motor via a 10:1 gearbox, which is powered by a Kollmorgen S700 servo drive. The drive is commanded by an ACS NTM standalone 8-axis EtherCAT master controller. This setup now allows for precise closed-loop control of the carriage's position and velocity, along with increasing maximum acceleration by over an order of magnitude to 2 m/s<sup>2</sup>, which is very important considering the relatively short tank length.
+The 0.25 inch diameter wire rope was replaced with a 7.5 cm wide steel-reinforced BrecoFlex ATL 20 timing belt. This belt runs through a custom-designed housing with symmetrical pulley housings at each end, driven at the wavemaker side. The drive pulley is mated to a Kollmorgen AKM82 servo motor via a 10:1 gearbox, which is powered by a Kollmorgen S700 servo drive. The drive is commanded by an ACS NTM standalone 8-axis EtherCAT master controller. This setup now allows for precise closed-loop control of the carriage's position and velocity, along with increasing maximum acceleration by over an order of magnitude to 2 m/s<sup>2</sup>, which is very important considering the relatively short tank length.
 
  
 ## Budget
