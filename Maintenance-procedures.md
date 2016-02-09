@@ -18,10 +18,10 @@ Using 6200 N as our target preload, we can calculate the necessary belt elongati
 
 Since the belt tensioner assembly consists of two clamps, this means each clamp should be pulled towards the center of the assembly 1.31 in, starting with a slack belt. Note that to start the threads on the tensioning clamps, a bar clamp may be necessary.
 
+<img alt='Measuring tensioning clamp overlap; currently at 1 3/4"' width="30%" align="right" src="https://cloud.githubusercontent.com/assets/4604869/12929265/c575c496-cf3f-11e5-8270-ad1b71b6d9df.png">
+
 
 ### Disassembly
-
-<img alt='Measuring tensioning clamp overlap; currently at 1 3/4"' width="30%" align="right" src="https://cloud.githubusercontent.com/assets/4604869/12929265/c575c496-cf3f-11e5-8270-ad1b71b6d9df.png">
 
 1. Loosen the tensioning clamp bracket button head screws using a 6 mm hex key. Keep screws in holes such that they will be placed back into the same holes upon reassembly. 
 2. Loosen the nuts on the tensioning clamp bracket to relieve belt tension. Loosen these until the belt is just about totally slack, but do not remove the nuts.
@@ -29,13 +29,13 @@ Since the belt tensioner assembly consists of two clamps, this means each clamp 
 
 ### Reassembly
 
+<img alt="Using a bar clamp to start the nuts on the tensioning clamp" width="30%" align="right" src="https://cloud.githubusercontent.com/assets/4604869/12929272/cdee22e4-cf3f-11e5-99cc-107cbebc03c2.png">
+
 1. Measure the tensioner clamp overlap on each side of the bracket. Record both these numbers for reference. Better yet, take a picture.
 2. Add the two overlap values together, subtract 2.63, then divide by two. The result is the new target overlap value for each side.
 3. Tighten the tensioning clamp nuts until the target overlap value is reached. Be careful that the button head screw threads do not catch on the edge of the lower plate.
 4. Tighten the 8 button head screws to secure the tensioning clamps to the lower plate and bracket.
 5. Tighten the tensioning clamp nuts another quarter to half turn. This will make the lower plate slightly concave, which is desirable to prevent rubbing along the timing belt housing.
-
-<img alt="Using a bar clamp to start the nuts on the tensioning clamp" width="30%" align="right" src="https://cloud.githubusercontent.com/assets/4604869/12929272/cdee22e4-cf3f-11e5-99cc-107cbebc03c2.png">
 
 
 ## Aligning linear shafts
