@@ -8,7 +8,7 @@ This page is a collection of maintenance procedures.
 
 ## Setting drive belt preload
 
-<img alt="Adjusting the belt tensioning clamp" align="right" width="30%" src="https://cloud.githubusercontent.com/assets/4604869/12929253/be295f72-cf3f-11e5-9b43-a45ec581b5a4.png">
+<img alt="Adjusting the belt tensioning clamp" align="right" width="25%" src="https://cloud.githubusercontent.com/assets/4604869/12929253/be295f72-cf3f-11e5-9b43-a45ec581b5a4.png">
 
 This section includes instructions for setting belt preload. BrecoFlex recommends belt preload be set equal to the highest load on the belt, which is estimated to be approximately 6200 N. This value was calculated using a 1 m<sup>2</sup> frontal area object with a drag coefficient of 1.2, moving at 3 m/s and accelerating at 2 m/s<sup>2</sup>, assuming a total moving mass of 400 kg. 
 
@@ -21,7 +21,7 @@ Since the belt tensioner assembly consists of two clamps, this means each clamp 
 
 ### Disassembly
 
-[{{ :tow_tank:maintenance:tensioner_overlap.jpg?direct&200|Measuring tensioning clamp overlap (currently at 1 3/4").}}]
+<img alt='Measuring tensioning clamp overlap; currently at 1 3/4"' width="25%" align="right" src="https://cloud.githubusercontent.com/assets/4604869/12929265/c575c496-cf3f-11e5-8270-ad1b71b6d9df.png">
 
 1. Loosen the tensioning clamp bracket button head screws using a 6 mm hex key. Keep screws in holes such that they will be placed back into the same holes upon reassembly. 
 2. Loosen the nuts on the tensioning clamp bracket to relieve belt tension. Loosen these until the belt is just about totally slack, but do not remove the nuts.
@@ -29,13 +29,13 @@ Since the belt tensioner assembly consists of two clamps, this means each clamp 
 
 ### Reassembly
 
-[{{ :tow_tank:maintenance:belt_clamp_tensioning.jpg?direct&200|Using a bar clamp to start the nuts on the tensioning clamp.}}]
-
 1. Measure the tensioner clamp overlap on each side of the bracket. Record both these numbers for reference. Better yet, take a picture.
 2. Add the two overlap values together, subtract 2.63, then divide by two. The result is the new target overlap value for each side.
 3. Tighten the tensioning clamp nuts until the target overlap value is reached. Be careful that the button head screw threads do not catch on the edge of the lower plate.
 4. Tighten the 8 button head screws to secure the tensioning clamps to the lower plate and bracket.
 5. Tighten the tensioning clamp nuts another quarter to half turn. This will make the lower plate slightly concave, which is desirable to prevent rubbing along the timing belt housing.
+
+<img alt="Using a bar clamp to start the nuts on the tensioning clamp" width="25%" align="right" src="https://cloud.githubusercontent.com/assets/4604869/12929272/cdee22e4-cf3f-11e5-99cc-107cbebc03c2.png">
 
 
 ## Aligning linear shafts
