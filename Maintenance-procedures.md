@@ -8,7 +8,7 @@ This page is a collection of maintenance procedures.
 
 ## Setting drive belt preload
 
-[{{ :tow_tank:maintenance:belt_tensioning.jpg?direct&200|Adjusting the belt tensioning clamp.}}]
+<img alt="Adjusting the belt tensioning clamp" align="right" width="30%" src="https://cloud.githubusercontent.com/assets/4604869/12929253/be295f72-cf3f-11e5-9b43-a45ec581b5a4.png">
 
 This section includes instructions for setting belt preload. BrecoFlex recommends belt preload be set equal to the highest load on the belt, which is estimated to be approximately 6200 N. This value was calculated using a 1 m<sup>2</sup> frontal area object with a drag coefficient of 1.2, moving at 3 m/s and accelerating at 2 m/s<sup>2</sup>, assuming a total moving mass of 400 kg. 
 
