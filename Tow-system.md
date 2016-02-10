@@ -92,4 +92,4 @@ Data can be collected using the ACS controller or (more commonly) the NI hardwar
 
 ## Host PC
 
-The tow system interfaces with the Tow Tank PC. See [[computers]] for details.
+The tow system interfaces with the [[Tow Tank PC]].
