@@ -1,4 +1,4 @@
-This computer is a custom PC, designed and built as part of the [[tow_tank:changes:2012:doe_upgrades]]. Relevant specs are listed in the table below.
+This computer is a custom PC, designed and built as part of the [[2012 DOE grant upgrades]]. Relevant specs are listed in the table below.
 
 | Spec | Value |
 |------|:------|
