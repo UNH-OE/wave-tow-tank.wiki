@@ -1,7 +1,7 @@
 This computer is a custom PC, designed and built as part of the [[2012 DOE grant upgrades]]. Relevant specs are listed in the table below.
 
 | Spec | Value |
-|------|:------|
+|-----:|:------|
 | Operating system | Windows 7 Professional 64-bit |
 | Motherboard | Intel BOXDZ68BC |
 | Processor | Intel Xeon E3-1230 Sandy Bridge | 
