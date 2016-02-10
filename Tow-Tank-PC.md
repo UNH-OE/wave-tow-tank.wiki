@@ -9,3 +9,5 @@ This computer is a custom PC, designed and built as part of the [[2012 DOE grant
 | Hard drives | 2x Western Digital WD Black WD1002FAEX 1TB and 1x Crucial SSD |
 | Video card | ATI 100-505606 FirePro V4800 |
 | Software installed | LabVIEW 2015, SolidWorks 2011, Microsoft Office 2010, MATLAB R2012a, Python(x,y) |
+
+<img src="http://i.imgur.com/luBh6mj.jpg" alt="Control platform desk with "Tow Tank PC displays">
