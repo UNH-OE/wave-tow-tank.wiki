@@ -87,7 +87,7 @@ There is an electronics cabinet on the tow carriage containing various network c
 
 ## Data acquisition
 
-Data can be collected using the ACS controller or (more commonly) the NI hardware in the [[DAQ cube]]. Also see [[instrumentation]]. 
+Data can be collected using the ACS controller or (more commonly) the NI hardware in the DAQ cube. See the [[DAQ system]] page for more details.
 
 
 ## Host PC
