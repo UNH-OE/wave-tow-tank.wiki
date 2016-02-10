@@ -1,3 +1,7 @@
+This page describes maintenance intervals for the tank components and systems. Note that it is not exhaustive, nor has it been strictly adhered to. Related info:
+
+* [[Maintenance procedures]]
+* [[Maintenance, repairs, changes]]
 
 
 | Frequency | Last performed | Task |
