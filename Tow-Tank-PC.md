@@ -1,0 +1,11 @@
+This computer is a custom PC, designed and built as part of the [[tow_tank:changes:2012:doe_upgrades]]. Relevant specs are listed in the table below.
+
+| Spec | Value |
+|------|:------|
+| Operating system | Windows 7 Professional 64-bit |
+| Motherboard | Intel BOXDZ68BC |
+| Processor | Intel Xeon E3-1230 Sandy Bridge | 
+| Memory | G.SKILL Ripjaws Series 16GB (4 x 4GB) 240-Pin DDR3 SDRAM DDR3 1600 |
+| Hard drives | 2x Western Digital WD Black WD1002FAEX 1TB and 1x Crucial SSD |
+| Video card | ATI 100-505606 FirePro V4800 |
+| Software installed | LabVIEW 2015, SolidWorks 2011, Microsoft Office 2010, MATLAB R2012a, Python(x,y) |
