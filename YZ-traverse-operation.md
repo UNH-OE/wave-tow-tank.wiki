@@ -6,9 +6,9 @@ The tank's [[YZ traverse]] carriage has the ability to position with a cross-tan
 
 ## Installation
 
-[{{ :tow_tank:operation:traverse_master_side_1m.png?direct&200|Figure 3. Master side spacing dimensions, putting the Vectrino probe 1 m from the turbine axis.}}]
+<a href="https://cloud.githubusercontent.com/assets/4604869/12726780/7260f252-c8e7-11e5-88cb-ec43ca305fb0.png"><img src="https://cloud.githubusercontent.com/assets/4604869/12726780/7260f252-c8e7-11e5-88cb-ec43ca305fb0.png" align="right" width="50%"></a>
 
-[{{ :tow_tank:operation:traverse_slave_side_1m.png?direct&200|Figure 4. Slave side spacing dimensions, putting the Vectrino probe 1 m from the turbine axis.}}]
+<a href="https://cloud.githubusercontent.com/assets/4604869/12726785/7b430a7c-c8e7-11e5-85e2-adabcc5bad61.png"><img src="https://cloud.githubusercontent.com/assets/4604869/12726785/7b430a7c-c8e7-11e5-85e2-adabcc5bad61.png" align="right" width="50%"></a>
 
 1. Mount the Vectrino+ probe in the holder, aligning it with a machinist's square and calipers. The measurement shown in the photo in the upper right should be approximately 0.432". This can be verified by flipping the square to the other side and remeasuring, ensuring the probe is equidistant from the square in each position.
 2. Lower the beach (see [[Beach operation]]).
@@ -55,4 +55,3 @@ The following motion parameters have been found to provide a good balance betwee
 ### Shutdown
 
 The probe holder should be pulled out of the water. This can be achieved by executing `ptp z, 1.18` from the SPiiPlus MMI terminal. The Tow Tank Controller Cabinet and On-Board Servo disconnects can then be shut off. 
-
