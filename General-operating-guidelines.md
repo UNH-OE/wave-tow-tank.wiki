@@ -19,7 +19,7 @@ This page contains info for operating the wave/tow tank systems. Please read thi
 ## Organization
 
 * **Leave things organized.** This means no equipment, tools, or supplies should be left on the control platform, carriage, tank walls, etc. after an experiment has been completed. Items left behind will be put in the "lost & found", which is located under the control platform.
-* Decking: If possible, replace any carriage decking at the end of an experiment. The pieces are numbered—see [[tow system]] for the layout.
+* Decking: If possible, replace any carriage decking at the end of an experiment. The pieces are numbered—see the [[carriage decking layout]].
 * Raise the beach when not in use. This is done to prevent tank fouling. See [[beach operation]] for instructions.
 
 
