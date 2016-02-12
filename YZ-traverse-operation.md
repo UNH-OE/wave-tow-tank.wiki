@@ -1,5 +1,5 @@
 <a href="https://cloud.githubusercontent.com/assets/4604869/12726775/66b2622e-c8e7-11e5-90e8-1797baf82f9b.png"><img align="right" width="50%" src="https://cloud.githubusercontent.com/assets/4604869/12726775/66b2622e-c8e7-11e5-90e8-1797baf82f9b.png" alt="Squaring the Vectrino probe in its holder"></a>
-The tank's [[YZ traverse]]carriage has the ability to position with a cross-tank (y) range of 3 m and a vertical (z) range of about 1 m.
+The tank's [[YZ traverse]] carriage has the ability to position with a cross-tank (y) range of 3 m and a vertical (z) range of about 1 m.
 
 [{{ :tow_tank:technical_info:yz_traverse.jpg?direct&200|Figure 2. YZ traverse installed and attached to carriage.}}]
 
