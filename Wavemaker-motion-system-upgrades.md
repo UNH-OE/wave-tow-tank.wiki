@@ -55,7 +55,7 @@ _Need to add some notes from Matt and Mike here_
     * [Debug software](https://github.com/petebachant/MakeWaves/wiki#contributing). This should only take a few days.
     * Verify [paddle dynamics calculations](http://nbviewer.ipython.org/github/petebachant/wavemaker-calcs/blob/master/notebook.ipynb).
     * Size, purchase, and install electric linear actuator, replacing hydraulic ram. Minarik already gave us a quote based on the calculations above. Possible manufacturers include Precision Technology and Exlar. Will be approximately $15k in hardware. Installation could take a week depending on how much modification has to be done to the existing ram mounts. 
-    * Remove hydraulic power plant, replacing with servo drive in additional electronics cabinet, spliced into existing EtherCAT control network. AC wiring from the [[tow_tank::changes::2012::doe_upgrades]] cost around $5k, so this should be a little less. This will take about a week or two.
+    * Remove hydraulic power plant, replacing with servo drive in additional electronics cabinet, spliced into existing EtherCAT control network. AC wiring from the [[2012 DOE grant upgrades]] cost around $5k, so this should be a little less. This will take about a week or two.
     * Enhance software to use existing ACS controller. This will actually be quite simple, and only take a few days. 
   2. Pros
     * Energy savings by eliminating pumping against bypass valve when not making waves. 
