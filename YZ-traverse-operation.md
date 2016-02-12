@@ -23,7 +23,7 @@ The tank's [[YZ traverse]] carriage has the ability to position with a cross-tan
 
 ## Removal
 
-[{{ :tow_tank:operation:vectrino_probe_foam.jpg?direct&200| Figure 5. Vectrino probe removed and encased within foam tube.}}]
+<a href="https://cloud.githubusercontent.com/assets/4604869/12726792/830addca-c8e7-11e5-96de-43522eb78f52.png"><img src="https://cloud.githubusercontent.com/assets/4604869/12726792/830addca-c8e7-11e5-96de-43522eb78f52.png" align="right" width="50%"></a>
 
 Removal is essentially the reverse of installation. Be sure to use the bearing plugs with the Thomson bearings, and to install the traverse carriage legs appropriately. 
 
