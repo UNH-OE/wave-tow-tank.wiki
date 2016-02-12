@@ -50,7 +50,7 @@ _Need to add some notes from Matt and Mike here_
     * EtherCAT servo valves are not easy to find and will take some work with vendors to get working with controller perfectly.
     * Retains noisy and relatively inefficient hydraulic equipment. 
     * May require new hydraulic cylinder, if newer feedback device cannot be installed. 
-3. Upgrade to electric linear actuator coupled to newer controller
+3. Upgrade to electric linear actuator coupled to newer controller :star: 
   1. Tasks
     * [Debug software](https://github.com/petebachant/MakeWaves/wiki#contributing). This should only take a few days.
     * Verify [paddle dynamics calculations](http://nbviewer.ipython.org/github/petebachant/wavemaker-calcs/blob/master/notebook.ipynb).
