@@ -1,4 +1,4 @@
-This page is a collection of maintenance procedures.
+These should only be performed by qualified staff. 
 
 
 ## Setting drive belt preload
