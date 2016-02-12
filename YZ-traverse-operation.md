@@ -1,6 +1,5 @@
-The tank's [[YZ traverse] ]carriage has the ability to position with a cross-tank (y) range of 3 m and a vertical (z) range of about 1 m.
-
-[{{ :tow_tank:operation:vectrino_probe_squaring.jpg?200|Figure 1. Squaring the Vectrino probe in its holder.}}]
+<a href="https://cloud.githubusercontent.com/assets/4604869/12726775/66b2622e-c8e7-11e5-90e8-1797baf82f9b.png"><img align="right" width="50%" src="https://cloud.githubusercontent.com/assets/4604869/12726775/66b2622e-c8e7-11e5-90e8-1797baf82f9b.png" alt="Squaring the Vectrino probe in its holder"></a>
+The tank's [[YZ traverse]]carriage has the ability to position with a cross-tank (y) range of 3 m and a vertical (z) range of about 1 m.
 
 [{{ :tow_tank:technical_info:yz_traverse.jpg?direct&200|Figure 2. YZ traverse installed and attached to carriage.}}]
 
@@ -11,7 +10,7 @@ The tank's [[YZ traverse] ]carriage has the ability to position with a cross-tan
 
 [{{ :tow_tank:operation:traverse_slave_side_1m.png?direct&200|Figure 4. Slave side spacing dimensions, putting the Vectrino probe 1 m from the turbine axis.}}]
 
-1. Mount the Vectrino+ probe in the holder, aligning it with a machinist's square and calipers. The measurement shown in Figure 1 should be approximately 0.432". This can be verified by flipping the square to the other side and remeasuring, ensuring the probe is equidistant from the square in each position.
+1. Mount the Vectrino+ probe in the holder, aligning it with a machinist's square and calipers. The measurement shown in the photo in the upper right should be approximately 0.432". This can be verified by flipping the square to the other side and remeasuring, ensuring the probe is equidistant from the square in each position.
 2. Lower the beach (see [[Beach operation]]).
 3. Install the linear bearing blocks onto the shafts at the beach end of the tank by removing the collars and carefully sliding the bearings into place. Note the marked orientation and direction of the bearings. Note that the Thomson bearings must be installed such that the shaft pushes out the plastic plug inside the bearing. 
 4. Using the beach hoists, lift the traverse carriage from the two carabiners and remove the legs. Store the legs on the appropriate shelf up on the tank control platform. 
