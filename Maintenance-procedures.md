@@ -1,11 +1,6 @@
 This page is a collection of maintenance procedures.
 
 
-## Missing items
-
-* Replacing beach mesh
-
-
 ## Setting drive belt preload
 
 <a href="https://cloud.githubusercontent.com/assets/4604869/12929253/be295f72-cf3f-11e5-9b43-a45ec581b5a4.png"><img alt="Adjusting the belt tensioning clamp" align="right" width="30%" src="https://cloud.githubusercontent.com/assets/4604869/12929253/be295f72-cf3f-11e5-9b43-a45ec581b5a4.png"></a>
@@ -31,7 +26,7 @@ Since the belt tensioner assembly consists of two clamps, this means each clamp 
 
 <a href="https://cloud.githubusercontent.com/assets/4604869/12929272/cdee22e4-cf3f-11e5-99cc-107cbebc03c2.png"><img alt="Using a bar clamp to start the nuts on the tensioning clamp" width="30%" align="right" src="https://cloud.githubusercontent.com/assets/4604869/12929272/cdee22e4-cf3f-11e5-99cc-107cbebc03c2.png"></a>
 
-1. Measure the tensioner clamp overlap on each side of the bracket. Record both these numbers for reference. Better yet, take a picture.
+1. Measure the tensioner clamp overlap on each side of the bracket. Record both these numbers for reference. Better yet, take some photos.
 2. Add the two overlap values together, subtract 2.63, then divide by two. The result is the new target overlap value for each side.
 3. Tighten the tensioning clamp nuts until the target overlap value is reached. Be careful that the button head screw threads do not catch on the edge of the lower plate.
 4. Tighten the 8 button head screws to secure the tensioning clamps to the lower plate and bracket.
