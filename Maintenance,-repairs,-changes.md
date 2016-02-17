@@ -1,5 +1,12 @@
 This page is a log of maintenance, repairs, and changes made to the wave/tow tank systems. See [[maintenance procedures]] for instructions and [[maintenance schedule]] for intervals.
 
+## 2016
+
+| Date | Managed by | Details |
+|------|------------|---------|
+| 2016.02.17 | Bachant | Updated Windows on Tow Tank PC. Still using Windows 7. | 
+| 2016.02.16 | Bachant | Updated LabVIEW 2015 32-bit and removed 64-bit. |
+
 
 ## 2015
 
