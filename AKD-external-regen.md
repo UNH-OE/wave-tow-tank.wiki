@@ -1,6 +1,4 @@
-Managed by: Pete Bachant
-
-Date completed: 2015.01.22 
+This upgrade/modification was completed by Pete Bachant on 2015.01.22.
 
 
 ## The problem
