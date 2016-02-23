@@ -18,7 +18,7 @@ Since the belt tensioner assembly consists of two clamps, this means each clamp 
 
 ### Disassembly
 
-1. Loosen the tensioning clamp bracket button head screws using a 6 mm hex key. Keep screws in holes such that they will be placed back into the same holes upon reassembly. 
+1. Loosen the tensioning clamp bracket button head screws using a 6 mm hex key. Screws should be completely removed from their tapped holes, but can be left in their slots such that they will be placed back into the same holes upon reassembly. The location of each screw is important since they were ground flat in place upon first assembly. 
 2. Loosen the nuts on the tensioning clamp bracket to relieve belt tension. Loosen these until the belt is just about totally slack, but do not remove the nuts.
 
 
