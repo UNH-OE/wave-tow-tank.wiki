@@ -4,9 +4,7 @@ Welcome to the UNH wave & tow tank wiki! The tank is a 36 m long, 3.66 m wide, 2
 
 ## Status
 
-**[[Tow system]]:** Not operational. Issues being addressed:
-
-* [#70: Replace upper belt sliding surface](https://github.com/UNH-OE/wave-tow-tank/issues/70)
+**[[Tow system]]:** Operational.
 
 **[[Wavemaker]]:** Operational for limited use. See the [issue tracker](https://github.com/UNH-OE/wave-tow-tank/labels/wavemaker) for more info.
 
