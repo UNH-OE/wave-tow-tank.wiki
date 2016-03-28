@@ -1,4 +1,4 @@
-This computer is a custom PC, designed and built as part of the [[2012 DOE grant upgrades]]. Relevant specs are listed in the table below.
+This computer is a custom PC, designed and built as part of the [[2012 DOE grant upgrades]]. Relevant specs are listed in the table below. There is a public "User" account for normal operation and an [Admin](https://github.com/UNH-OE/wave-tow-tank-admin) account for administration tasks.
 
 | Spec | Value |
 |-----:|:------|
