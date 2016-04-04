@@ -23,13 +23,13 @@ These outlets are protected by GFCI breakers located inside the cabinet. Disconn
 
 ## Ethernet jacks
 
-[{{ :tow_tank:technical_info:onboard_cabinet.jpg?direct&200|Figure 3: On-board electronics cabinet.}}]
-
 | Label | Description |
 |-------|:------------|
 | EtherCAT | This jack is routed to the service port on the AKD drive inside the cabinet. |
 | Ethernet 1 | Connects the NI 9188 data acquisition chassis directly to the main PC on the control platform. |
 | Ethernet 2 | Is connected to the router at the control platform, running through a switch in the tow controller cabinet (which needs to be on to connect). This jack is normally used for the Ethernet-serial server. |
+
+<img src="https://i.imgur.com/QGsLKYo.jpg" align="right" width="50%">
 
 
 ## Jog pendant
