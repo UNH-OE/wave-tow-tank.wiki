@@ -40,9 +40,9 @@ Point-to-point moves in absolute coordinates are disabled until the axis has bee
 
 ### Point-to-point motion
 
-Point-to-point moves can be executed in either relative or absolute coordinates. Note that moves in absolute coordinates require the axis to be homed. See section above for homing routine execution. To execute a point-to-point move, type the desired target position, velocity, and acceleration/deceleration into the corresponding boxes, then press "GO". The "Halt" button will stop motion at the specified deceleration, whereas the emergency stop buttons will stop motion at maximum deceleration.
+<img src="http://i.imgur.com/WNRXW2q.png" align="right">
 
-[{{ :tow_tank:software:tow-020-screenshot.png?direct&200|Figure 3: //Tow// application main window.}}]
+Point-to-point moves can be executed in either relative or absolute coordinates. Note that moves in absolute coordinates require the axis to be homed. See section above for homing routine execution. To execute a point-to-point move, type the desired target position, velocity, and acceleration/deceleration into the corresponding boxes, then press "GO". The "Halt" button will stop motion at the specified deceleration, whereas the emergency stop buttons will stop motion at maximum deceleration.
 
 
 ### Shortcuts
