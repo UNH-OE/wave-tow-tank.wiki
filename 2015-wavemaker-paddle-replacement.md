@@ -1,3 +1,5 @@
+![image](https://cloud.githubusercontent.com/assets/4604869/9742295/3dcbf69a-562d-11e5-80a3-06d57d2f45e4.png)
+
 Note: This documentation is very incomplete.
 
 Issue: [#22](https://github.com/UNH-OE/tow-tank-issues/issues/22)
