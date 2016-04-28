@@ -33,11 +33,12 @@ The hinge plate for the flapper is to be ground and painted 7/22/2014. This puts
 
 Draft fabrication drawings are complete for a composite paddle utilizing a welded, powder coated aluminum base for interfacing with the hinge and an all fiberglass paddle made from Strongwell's Extren Series 300. The drawings have gone out for quote to Strongwell for the FRP fabrication and Assembly, and Custom Welding for all Aluminum and Steel pieces. -Matt
 
-{{:tow_tank:to-do:paddle_frp_fab_dwgs.pdf|}}
+* [Paddle FRP fabrication drawings](https://unh.box.com/s/tiadzol7uz2dxckj2ykv9pucmfbqjqll)
+* [Aluminum paddle hinge drawings](https://unh.box.com/s/gxjyrk7n6581mxtqbfvbhhmjp32dd0cf)
 
-{{:tow_tank:to-do:paddle_hinge_aluminum_fab_dwgs.pdf|}}
+New paddle design has gone through several iterations to include a review of: Structural FRP designs, Cored layed up fiberglass designs, Structural Aluminum designs, and blends of each. The old paddle was drawn in CAD for analysis comparison and dimension reference.
 
-New paddle design has gone through several iterations to include a review of: Structural FRP designs, Cored layed up fiberglass designs, Structural Aluminum designs, and blends of each. The old paddle was drawn in CAD for analysis comparison and dimension reference.{{:tow_tank:to-do:paddle_assly.pdf|Old Paddle Drawing}}
+See the [old paddle drawing](https://unh.box.com/s/psd5vwqyprjg0s8bvo4pfc27afadlf9c) for reference.
 
 A design review will be called once an acceptable option is developed.
 
