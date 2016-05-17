@@ -2,6 +2,8 @@
 
 The OPIE system consists of a camera and a laptop. The laptop acquires images using the software Streampix and calculates motion time histories using the UNH-developed matlab script OPIE.m. This gear, with step-by-step instructions, is kept in a black pelican case. 
 
+See [Software/OPIE wiki](https://github.com/UNH-OE/OPIE/wiki)
+
 # Kinovea
 
 Kinovea is an open-source image tracking software that uses image-correlation-based optical tracking. 
