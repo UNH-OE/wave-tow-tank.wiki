@@ -35,7 +35,7 @@ _TODO: Finish this section_
 
 | Requirement | Target | Prediction method |
 |-------------|--------|-------------------|
-| Max tow speed | 3 m/s | Kollmorgen Motioneering software was used by Target Electronics/Minarik to ensure steady force based on 1 m<sup>2</sum> submerged frontal area with a drag coefficient of 1.2 (5400 N) could be met by motor/gearhead combination. |
+| Max tow speed | 3 m/s | Kollmorgen Motioneering software was used by Target Electronics/Minarik to ensure steady force based on 1 m<sup>2</sup> submerged frontal area with a drag coefficient of 1.2 (5400 N) could be met by motor/gearhead combination. |
 | Max acceleration | 2 m/s<sup>2</sup> | Kollmorgen Motioneering software. See above. Additional inertial loading computed based on a 400 kg towed mass, bringing total max force during acceleration up to 6200 N. |
 | Max tow force | 6200 N | Requirement derived from above. To verify chosen concepts would work, the following calculations were checked: linear shaft mount FEA (SolidWorks Simulation), belt tensile strength, belt tooth shear, belt tensioner bracket FEA (SolidWorks Simulation), pulley housing FEA (SolidWorks simulation). |
 | Onboard power | Run PIV system and onboard turbine servo. | Single phase amperage for PIV computed based on component fuses. Onboard servo sized with Kollmorgen Motioneering software. |
