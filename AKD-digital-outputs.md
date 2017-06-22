@@ -14,18 +14,6 @@ which is currently run in buffer 0 at controller startup.
 To write to these outputs, one can use the Inputs/Outputs Manager in _SPiiPlus MMI Application Studio_, or write to the variables `OUT1.16` and `OUT1.17` for outputs 1 and 2, respectively. Set 0 for low and 1 for high.
 
 
-### Using the `COEWRITE` command
-
-One should be able to use
-
-```
-outs.16 = 0
-COEWRITE/4 (1, 0x60FE, 1, outs)
-```
-
-but this currently doesn't work. It's easier to use the controller variables, however. 
-
-
 ## Emulated encoder output
 
 The table below shows the wiring for using the `turbine_angle` Global Virtual Channel.
