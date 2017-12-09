@@ -45,6 +45,13 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
     the ACS controller as a client on the network, so I may need to go read the MAC address and add it at the
     correct IP manually. Didn't appear to have a MAC address written on it, so this may not be possible.
 25. Plugged the ACS EtherCAT network cable into the OE-WAVE PC. Was able to connect to the "Unidentified network".
+26. Unloaded and restarted SPiiPlus User Mode Driver from the system tray.
+27. Created `C:/Users/OEAdmin/dev` directory for storing custom software.
+28. Cloned Tow repository from GitHub and attempted to run the `test.py` script within--could not connect to the 
+    controller, just like from SPiiPlus MMI App Studio.
+29. May have found the controller's MAC address (`00:10:F3:23:2A:78`) saved here: 
+    https://github.com/UNH-OE/wave-tow-tank/blob/master/ACS-NTM/NTM00269B1%20-%20SystemInformation.txt#L120.
+
 
 
 ## TODO
