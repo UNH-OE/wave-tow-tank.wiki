@@ -13,4 +13,14 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
    aren't available for Python 3 yet. More on this later.
 7. Opened up NI-MAX to see if I could connect to all the devices.
 8. Logged into the cDAQ-9188 using the credentials listed in https://github.com/UNH-OE/wave-tow-tank-admin.
+9. Clicked "Add device" in NI-MAX to add the cDAQ-9188 to the system. After this, the modules were discovered.
+   Note that the Global Virtual Channels should also be backed up in 
+   [this repository](https://github.com/UNH-OE/wave-tow-tank/blob/master/NI-MAX/configData.txt), but those should
+   only be necessary to run TurbineDAQ.
+10. Checked the USB-6211 test panels in NI-MAX to ensure we could communicate with that--looks good.
+11. Checked the 9205 test panels similar to above--looks good.
 
+
+## TODO
+
+Things I wasn't able to do today:
