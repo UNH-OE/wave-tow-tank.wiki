@@ -36,7 +36,14 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
     be safe.
 20. Pinned the `C:/Users/OEAdmin` to the Quick Access list in Windows Explorer--this is where many files and/or 
     subdirectories will go.
-
+21. Enabled manual IP address assignment in the router LAN-DHCP settings page. Not seeing the ACS controller
+    connected as a client, however.
+22. Opened up SPiiPlus MMI Application Studio and removed the simulator component from the workspace.
+23. Right clicked on "Workspace 'New'" and clicked "Add controller".
+24. Seemed to be able to connect to controller at `192.168.1.82:701`, but it looks like the program manager is
+    empty, so this may not be the correct controller--yep, this connected me to the simulator. Not seeing
+    the ACS controller as a client on the network, so I may need to go read the MAC address and add it at the
+    correct IP manually.
 
 ## TODO
 
