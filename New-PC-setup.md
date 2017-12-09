@@ -43,7 +43,9 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
 24. Seemed to be able to connect to controller at `192.168.1.82:701`, but it looks like the program manager is
     empty, so this may not be the correct controller--yep, this connected me to the simulator. Not seeing
     the ACS controller as a client on the network, so I may need to go read the MAC address and add it at the
-    correct IP manually.
+    correct IP manually. Didn't appear to have a MAC address written on it, so this may not be possible.
+25. Plugged the ACS EtherCAT network cable into the OE-WAVE PC. Was able to connect to the "Unidentified network".
+
 
 ## TODO
 
