@@ -57,6 +57,8 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
     port using null modem adapter in that controller cabinet--worked. Tried SPiiPlus 2.28, which wasn't any different.
     Set IP on network connected to controller as `10.0.0.101` (in Windows network adapter settings), 
     and was able to connect via SPiiPlus 2.40.
+31. Used local admin `Wave` account to add `OEAdmin` to the Administrators group.
+32. Removed local install of Anaconda.
 
 
 ## TODO
