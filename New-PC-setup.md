@@ -1,5 +1,7 @@
 On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new computer setup with the tow tank motion controller, Ethernet serial server, NI cDAQ chassis, and NI USB-6211 (for wavemaker output). This page is meant to be a record of what was done.
 
+1. Noticed that many cable carrier tray sections are loose, the plastic trim on one side of the timing belt
+   housing is damaged, and the on-board servo cabinet disconnect also appears to have been damaged.
 1. Turned on on-board 120 VAC, on-board servo, and tow controller cabinet disconnects.
 2. Logged on to the new OE-WAVE PC using the local `OEAdmin` account.
 3. Logged in to GitHub on Chrome with my user account to start writing this page.
@@ -8,8 +10,10 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
     1. Did not have admin rights to make changes to computer, so I will probably only be able to make
        changes in this home directory. This could be an issue later.
 5. Tried to delete shortcuts from desktop but needed admin rights to do this.
-6. Downloaded the [Anaconda installer](https://www.anaconda.com/download/). Ultimately it would be great if we could use
-   Anaconda instead of Python(x,y), since Python 2.7 is being deprecated in 2020, but there may be some packages that
+6. Downloaded the [Anaconda (Python 3.6) installer](https://www.anaconda.com/download/). 
+   Ultimately it would be great if we could use
+   Anaconda instead of Python(x,y), since Python 2.7 is being deprecated in 2020, 
+   but there may be some packages that
    aren't available for Python 3 yet. More on this later.
 7. Opened up NI-MAX to see if I could connect to all the devices.
 8. Logged into the cDAQ-9188 using the credentials listed in https://github.com/UNH-OE/wave-tow-tank-admin.
@@ -19,6 +23,19 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
    only be necessary to run TurbineDAQ.
 10. Checked the USB-6211 test panels in NI-MAX to ensure we could communicate with that--looks good.
 11. Checked the 9205 test panels similar to above--looks good.
+12. Checked that Git for Windows was installed--looks good.
+13. Enabled `ctrl+shift+letter` shortcuts for Git Bash (right click on window and click "options").
+14. Installed Anaconda with all the defaults (only install for this user; this could be an issue for others
+    using this PC).
+15. Pinned Git Bash to taskbar (many things from here on out will be done from there).
+16. Checked to see if Git has been configured with `git config --global --list`--it hasn't been.
+17. Checked to see if the old ACS SPiiPlus workspace file was backed up in this Git repo--not there.
+18. Logged into the router by navigating to `192.168.1.1` in Chrome and using the credentials listed in the
+    [`wave-tow-tank-admin` repo](https://github.com/UNH-OE/wave-tow-tank-admin#tow-tank-router).
+19. Updated firmware for the router. This may not have been done after the recent WiFi security scare, so best to
+    be safe.
+20. Pinned the `C:/Users/OEAdmin` to the Quick Access list in Windows Explorer--this is where many files and/or 
+    subdirectories will go.
 
 
 ## TODO
