@@ -1,3 +1,5 @@
+The computer that controlled the tow and wave tank was damaged in the Chase OE Lab renovation in 2017.
+
 On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new computer setup with the tow tank motion controller, Ethernet serial server, NI cDAQ chassis, and NI USB-6211 (for wavemaker output). This page is meant to be a record of what was done.
 
 1. Noticed that many cable carrier tray sections are loose, the plastic trim on one side of the timing belt
@@ -16,7 +18,7 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
    but there may be some packages that
    aren't available for Python 3 yet. More on this later.
 7. Opened up NI-MAX to see if I could connect to all the devices.
-8. Logged into the cDAQ-9188 using the credentials listed in https://github.com/UNH-OE/wave-tow-tank-admin.
+8. Logged into the cDAQ-9188 (CompactDAQ Chassis) using the credentials listed in https://github.com/UNH-OE/wave-tow-tank-admin.
 9. Clicked "Add device" in NI-MAX to add the cDAQ-9188 to the system. After this, the modules were discovered.
    Note that the Global Virtual Channels should also be backed up in 
    [this repository](https://github.com/UNH-OE/wave-tow-tank/blob/master/NI-MAX/configData.txt), but those should
@@ -51,7 +53,10 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
     controller, just like from SPiiPlus MMI App Studio.
 29. May have found the controller's MAC address (`00:10:F3:23:2A:78`) saved here: 
     https://github.com/UNH-OE/wave-tow-tank/blob/master/ACS-NTM/NTM00269B1%20-%20SystemInformation.txt#L120.
-
+30. Attempted to connect to ACS controller from my laptop over Ethernet--no go. Plugged in a connected via serial
+    port using null modem adapter in that controller cabinet--worked. Tried SPiiPlus 2.28, which wasn't any different.
+    Set IP on network connected to controller as `10.0.0.101` (in Windows network adapter settings), 
+    and was able to connect via SPiiPlus 2.40.
 
 
 ## TODO
