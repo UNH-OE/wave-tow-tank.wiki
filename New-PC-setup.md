@@ -61,6 +61,10 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
 32. Removed local install of Anaconda.
 
 
-## TODO
+## Back on January 12, 2018
 
-Things I wasn't able to do today:
+1. Started up tow systems in typical fashion.
+2. Logged in to `OEAdmin` account on PC.
+3. Ran `choco upgrade all -y` from an Administrator command prompt--no changes.
+4. Downloaded [Vectrino Plus](https://drive.google.com/open?id=0BwMVIAlxIxfZakkybnJybFotX0E) software.
+5. Downloaded Nortek's [PdCommATL](https://drive.google.com/open?id=0BwMVIAlxIxfZRVlEa1VXZ3pCQkk) software.
