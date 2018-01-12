@@ -75,3 +75,7 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
 10. Missing Nortek Python package, so ran `pip install https://github.com/petebachant/Nortek-Python/archive/master.zip`.
 11. Was able to launch TurbineDAQ from it's repository directory by running `python turbinedaq.py` (in Git Bash).
 12. Was able to successfully monitor ACS controller signals from TurbineDAQ software.
+13. Cloned the `wave-tow-tank` repo to `~/dev` to have access to NI config backup.
+14. Launched NI-MAX by pressing the Windows key and typing "max".
+15. Deleted cDAQ chassis from system and imported all config data from `~/dev/wave-tow-tank/NI-MAX/configData.txt`.
+16. Was then able to monitor DAQ signals from TurbineDAQ.
