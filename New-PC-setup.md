@@ -68,3 +68,10 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
 3. Ran `choco upgrade all -y` from an Administrator command prompt--no changes.
 4. Downloaded [Vectrino Plus](https://drive.google.com/open?id=0BwMVIAlxIxfZakkybnJybFotX0E) software.
 5. Downloaded Nortek's [PdCommATL](https://drive.google.com/open?id=0BwMVIAlxIxfZRVlEa1VXZ3pCQkk) software.
+6. Installed Nortek Vectrino Plus and PdCommATL.
+7. Cloned TurbineDAQ to `~/dev/TurbineDAQ`.
+8. Attempted to run TurbineDAQ, but this failed due to missing `pxl` library, so ran `pip install pxl`.
+9. Missing MicronOpt package, so ran `pip install https://github.com/petebachant/MicronOpt-Python/archive/master.zip`.
+10. Missing Nortek Python package, so ran `pip install https://github.com/petebachant/Nortek-Python/archive/master.zip`.
+11. Was able to launch TurbineDAQ from it's repository directory by running `python turbinedaq.py` (in Git Bash).
+12. Was able to successfully monitor ACS controller signals from TurbineDAQ software.
