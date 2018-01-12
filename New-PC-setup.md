@@ -79,3 +79,8 @@ On December 9, 2017, I (`@petebachant`) came up to UNH to try to get a new compu
 14. Launched NI-MAX by pressing the Windows key and typing "max".
 15. Deleted cDAQ chassis from system and imported all config data from `~/dev/wave-tow-tank/NI-MAX/configData.txt`.
 16. Was then able to monitor DAQ signals from TurbineDAQ.
+17. Was able to get the Ethernet serial server to fire up after finding and correcting a loose power supply wire.
+18. Installed Quatech Ethernet serial drivers from https://drive.google.com/open?id=1-Zkf2Wfe2qoMD2YqXB7to3Gn1mvv932t.
+19. Installed GitHub Atom text editor from https://atom.io.
+20. Installed some packages for Atom with `apm install symbols-tree-view autocomplete-python python-tools`.
+21. Looked in the TurbineDAQ source code for which COM port it assumes the Vectrino would run from. Turns out to be COM2, so set the first port of the Ethernet serial server as COM2 in the device manager.
