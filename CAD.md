@@ -9,3 +9,6 @@
 
 ## Drawings (2D)
 * [Manufacturing drawings from 2012 upgrades (PDF)](https://drive.google.com/file/d/0BwMVIAlxIxfZa3NiRGpKaGNibEE/view?usp=sharing&resourcekey=0-8o9bJdIjXTvwVc4eM7tGXw)
+
+### Electrical
+* [Regen resistor cabinet](https://drive.google.com/file/d/0BwMVIAlxIxfZTV9JSW9uS2FTRkk/view?usp=sharing&resourcekey=0-G33nFFh_rhxMeRp53TEaiA)
