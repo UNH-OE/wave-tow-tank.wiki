@@ -49,6 +49,7 @@ See the [budget overview spreadsheet](https://docs.google.com/spreadsheets/d/10c
 ## CAD
 
 * [2D manufacturing drawing package](https://drive.google.com/file/d/0BwMVIAlxIxfZa3NiRGpKaGNibEE/edit?usp=sharing)
+* [Regen resistor add-on cabinet](https://drive.google.com/file/d/0BwMVIAlxIxfZTV9JSW9uS2FTRkk/view?usp=sharing&resourcekey=0-G33nFFh_rhxMeRp53TEaiA)
 
 
 ## Things that could/should have been done differently
