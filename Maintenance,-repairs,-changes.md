@@ -1,5 +1,11 @@
 This page is a log of maintenance, repairs, and changes made to the wave/tow tank systems. See [[maintenance procedures]] for instructions and [[maintenance schedule]] for intervals.
 
+## 2024
+
+| Date | Managed by | Details |
+|------|------------|---------|
+| 2024.07.06 | Pamboukes | Cleaned linear guide rails.  Greased carriage linear bearings.  Notable scoring observed on guide rails, both sides.
+
 ## 2016
 
 | Date | Managed by | Details |
