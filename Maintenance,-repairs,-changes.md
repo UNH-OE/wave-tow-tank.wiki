@@ -1,5 +1,10 @@
 This page is a log of maintenance, repairs, and changes made to the wave/tow tank systems. See [[maintenance procedures]] for instructions and [[maintenance schedule]] for intervals.
 
+## 2025
+
+| Date | Managed by | Details |
+|------|------------|---------|
+| 2025.5.13 | Bachant, Pamboukes | Updated Tow to V0.3.1 - notable change includes requirement to home prior to running (non-pendant or non-jog) moves in absolute or relative modes.  
 ## 2024
 
 | Date | Managed by | Details |
