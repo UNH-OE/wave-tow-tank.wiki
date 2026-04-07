@@ -18,7 +18,7 @@ This section provides instructions on operating the tow carriage motion system. 
 **Figure 1:** Power disconnects.
 
 1. Before any operation of the tow system, be sure the carriage path is free from equipment, debris, and/or personnel.
-2. Switch on the on-board servo power disconnect (3rd from the left), shown in Figure 1.
+2. Switch on the on-board servo power disconnect, shown in Figure 1.
 3. **Wait at least 30 seconds**, then switch on the tow tank controller cabinet disconnect (HP4-7,9,11 tag), shown in Figure 2, located on the tank wall opposite from the disconnects shown in Figure 1.
 
 
