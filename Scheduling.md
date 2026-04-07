@@ -1,1 +1,1 @@
-Use of the tank must be scheduled on the [tank calendar](https://calendar.google.com/calendar/embed?src=ns5t5hlnovu5dusp8jv2urn4cg%40group.calendar.google.com&ctz=America/New_York). To reserve a time, please contact [Jim Szmyt](mailto:james.szmyt@unh.edu).
+Use of the tank must be scheduled on the [tank calendar](https://calendar.google.com/calendar/embed?src=ns5t5hlnovu5dusp8jv2urn4cg%40group.calendar.google.com&ctz=America/New_York). To reserve a time, please contact [Karin Whiting](mailto:Karin.Whiting@unh.edu).
