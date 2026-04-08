@@ -21,10 +21,13 @@ This section provides instructions on operating the tow carriage motion system. 
 2. Switch on the on-board servo power disconnect, shown in Figure 1.
 3. **Wait at least 30 seconds**, then switch on the tow tank controller cabinet disconnect (HP4-7,9,11 tag), shown in Figure 2, located on the tank wall opposite from the disconnects shown in Figure 1.
 
+<a href="http://i.imgur.com/rcNu1w7.png"><img src="http://i.imgur.com/rcNu1w7.png" align="center" width="50%"></a>
+
+**Figure 2:** Tow Tank Controller Cabinet Disconnect
 
 ## Simple carriage motion: using Tow
 
-<a href="http://i.imgur.com/rcNu1w7.png"><img src="http://i.imgur.com/rcNu1w7.png" align="right" width="50%"></a>
+
 
 Basic operation of the tow system can be achieved using the [_Tow_](https://github.com/petebachant/Tow) application. _Tow_ is a simple user interface for executing point-to-point and jog motion of the tow carriage. To get started:
 
@@ -40,7 +43,7 @@ Point-to-point moves in absolute coordinates are disabled until the axis has bee
 
 ### Point-to-point motion
 
-<img src="http://i.imgur.com/WNRXW2q.png" align="right">
+<img src="http://i.imgur.com/WNRXW2q.png" align="right" >
 
 Point-to-point moves can be executed in either relative or absolute coordinates. Note that moves in absolute coordinates require the axis to be homed. See section above for homing routine execution. To execute a point-to-point move, type the desired target position, velocity, and acceleration/deceleration into the corresponding boxes, then press "GO". The "Halt" button will stop motion at the specified deceleration, whereas the emergency stop buttons will stop motion at maximum deceleration.
 
