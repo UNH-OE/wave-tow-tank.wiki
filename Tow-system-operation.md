@@ -92,7 +92,7 @@ The axis can be jogged at low speed directly from the application via the left a
 
 1. Close the _Tow_ (or SPiiPlus) application and log-off or lock the Tow Tank PC (do not shut down).  
 2. Turn off the controller cabinet disconnect (HP4-7,9,11 tag) shown in Figure 2.
-3. Turn off the on-board servo disconnect, shown in Figure 1.
+3. Turn off the on-board servo drive disconnect, shown in Figure 1.
 
 
 ## Advanced operation
