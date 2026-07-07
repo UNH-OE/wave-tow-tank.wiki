@@ -32,22 +32,28 @@ This section provides instructions on operating the tow carriage motion system. 
 Basic operation of the tow system can be achieved using the [_Tow_](https://github.com/petebachant/Tow) application. _Tow_ is a simple user interface for executing point-to-point and jog motion of the tow carriage. To get started:
 
 1. Log on to the Tow Tank PC up on the control platform using the ".\Wave" account. The password is near the computer.
-2. Launch the _Tow_ app by clicking the icon on the taskbar (Figure xx). The app will automatically attempt to connect to the controller. If the attempt is unsuccessful, make sure the controller is powered-on, and the SPiiPlus User Mode Driver (Figure xx) is running in the system tray.
-3. Once connected, the main window will be shown, as in Figure 3. The axis can be enabled by clicking the "Enable" button.
+2. Launch the _Tow_ app by clicking the icon on the taskbar (Figure 3). The app will automatically attempt to connect to the controller. If the attempt is unsuccessful, make sure the controller is powered-on, and the SPiiPlus User Mode Driver (Figure 4) is running in the system tray.
+3. Once connected, the main window will be shown, as in Figure 5. The axis can be enabled by clicking the "Enable" button, as shown in Figure 6. Please note, this only allows jogging motion until the carriage is homed.
 <img width="70" height="81" alt="Tow software" src="https://github.com/user-attachments/assets/e7de7322-e644-4141-8da6-edb438da36ff" />
+**Figure 3:** Tow Software Icon
 <img width="287" height="172" alt="spiiplus running" src="https://github.com/user-attachments/assets/ebbcfe31-60da-4fdc-a2ac-bfb771bc840a" />
+**Figure 4:** SPiiPlus User Mode Driver
 <img width="307" height="333" alt="initial login" src="https://github.com/user-attachments/assets/28aa9c35-3d5c-44de-9305-af7ba043cb03" />
+**Figure 5:** Initial Tow Screen
 <img width="307" height="332" alt="enabled" src="https://github.com/user-attachments/assets/2b7deb78-9849-4545-8d14-35cb19e42937" />
+**Figure 6:** Motion Enabled before Homing
 
 ### Homing
 
-Point-to-point moves in absolute coordinates are disabled until the axis has been homed, a process where the carriage moves until it contacts the negative (beach side) limit switch, then zeros its reference position. The homing routine can be called by selecting "Run Homing" from the "Homing" menu.
+Point-to-point moves in absolute coordinates are disabled until the axis has been homed, a process where the carriage moves until it contacts the negative (beach side) limit switch, then zeros its reference position. The homing routine can be called by selecting "Run Homing" from the "Homing" menu, as shown in Figure 7.
 
 <img width="319" height="342" alt="homing menu" src="https://github.com/user-attachments/assets/32f91249-ce08-4285-a308-6ec38b91a24b" />
+**Figure 7:** Homing Menu
 
-Once the carriage has been homed, all motion will be enabled.
+Once the carriage has been homed, all motion will be enabled, as shown in Figure 8.
 
 <img width="306" height="330" alt="running" src="https://github.com/user-attachments/assets/5640b863-7092-4cdc-98fe-ac54d7966d66" />
+**Figure 8:** All Motion Enabled
 
 ### Point-to-point motion
 
@@ -55,7 +61,7 @@ Once the carriage has been homed, all motion will be enabled.
 
 Point-to-point moves can be executed in either relative* or absolute** coordinates. Note that moves in absolute coordinates require the axis to be homed. See section above for homing routine execution. To execute a point-to-point move, type the desired target position, velocity, and acceleration/deceleration into the corresponding boxes, then press "GO". The "Halt" button will stop motion at the specified deceleration, whereas the emergency stop buttons will stop motion at maximum deceleration.
 
-*Relative coordinates will move the carriage the specified distance from the current location.
+*Relative coordinates will move the carriage the specified distance from the current location. Positive moves the carriage towards the wave maker. Negative moves the carriage towards the beach.
  
 **Absolute coordinates will move the carriage to the specified location in reference to the home zero position. 
 
@@ -66,9 +72,10 @@ There are three shortcut buttons for executing point-to-point moves to common ta
 
 ### Jog motion
 
-The axis can be jogged at low speed directly from the application via the left and right-arrow buttons on the main toolbar. The jog pendant, located on the carriage, can be activated/deactivated by pressing the "Pendant" button. Note: a quick double-press of a jog button will latch the jog motion. It can be unlatched by pressing either jog button.
+The axis can be jogged at low speed directly from the application via the left and right-arrow buttons on the main toolbar (Figure 9). The jog pendant, located on the carriage, can be activated/deactivated by pressing the "Pendant" button (Figure 9). Note: a quick double-press of a jog button will latch the jog motion. It can be unlatched by pressing either jog button.
 
 <img width="164" height="40" alt="jog mode" src="https://github.com/user-attachments/assets/fee3aa79-e495-473b-8078-a95ca72d3943" />
+**Figure 9:** Jog and Pendant Buttons
 
 ## Shutdown procedure
 
