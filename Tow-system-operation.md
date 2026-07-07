@@ -53,7 +53,7 @@ Basic operation of the tow system can be achieved using the [_Tow_](https://gith
 
 ### Homing
 
-Point-to-point moves in absolute coordinates are disabled until the axis has been homed, a process where the carriage moves until it contacts the negative (beach side) limit switch, then zeros its reference position. The homing routine can be called by selecting "Run Homing" from the "Homing" menu, as shown in Figure 7.
+Point-to-point moves are disabled until the axis has been homed, a process where the carriage moves until it contacts the negative (beach side) limit switch, then zeros its reference position. The homing routine can be called by selecting "Run Homing" from the "Homing" menu, as shown in Figure 7.
 
 <img width="319" height="342" alt="homing menu" src="https://github.com/user-attachments/assets/32f91249-ce08-4285-a308-6ec38b91a24b" />
 
@@ -69,7 +69,7 @@ Once the carriage has been homed, all motion will be enabled, as shown in Figure
 
 <img src="http://i.imgur.com/WNRXW2q.png" align="right" >
 
-Point-to-point moves can be executed in either relative* or absolute** coordinates. Note that moves in absolute coordinates require the axis to be homed. See section above for homing routine execution. To execute a point-to-point move, type the desired target position, velocity, and acceleration/deceleration into the corresponding boxes, then press "GO". The "Halt" button will stop motion at the specified deceleration, whereas the emergency stop buttons will stop motion at maximum deceleration.
+Point-to-point moves can be executed in either relative* or absolute** coordinates. Note that point-to-point moves require the axis to be homed. See section above for homing routine execution. To execute a point-to-point move, type the desired target position, velocity, and acceleration/deceleration into the corresponding boxes, then press "GO". The "Halt" button will stop motion at the specified deceleration, whereas the emergency stop buttons will stop motion at maximum deceleration.
 
 *Relative coordinates will move the carriage the specified distance from the current location. Positive moves the carriage towards the wave maker. Negative moves the carriage towards the beach.
  
