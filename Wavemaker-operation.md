@@ -17,7 +17,7 @@ The following is a quick step-by-step guide to getting the wavemaker system powe
 
 **Figure 2:** Pressure Release Valve for Hydraulic System
 
-<img width="3072" height="4080" alt="spinning part" src="https://github.com/user-attachments/assets/58a73f94-14de-46ec-93da-f013de854957" />
+<img width="391" height="401" alt="spinning piece cropped" src="https://github.com/user-attachments/assets/cafa79c1-e765-4958-b9b4-021f41ad6785" />
 
 **Figure 3:** Spinning Motor Piece
 
@@ -25,7 +25,7 @@ The following is a quick step-by-step guide to getting the wavemaker system powe
 
 ![makewaves_mainwindow](https://cloud.githubusercontent.com/assets/4604869/11914326/92c01f0a-a64b-11e5-8909-99ff2a7c1bcf.png)
 
-**Figure 2:** _MakeWaves_ application main window.
+**Figure 4:** _MakeWaves_ application main window.
 
 _Note: This application is still in [development](https://github.com/petebachant/MakeWaves/wiki), and has not been validated against experimental measurements, so use with caution._
 
@@ -37,6 +37,6 @@ Please report any bugs or feature requests at https://github.com/petebachant/Mak
 ## Shutting everything down
 
 1. Stop and close any open wavemaking software.
-2. Open the ball valve very slowly to depressurize the hydraulic cylinder. Note that this may be loud.
-3. Press the red power button on the Wavemaker water pump on/off box.
-4. Switch off the Wavemaker hydraulic pump disconnect that is 5th from the left.
+2. Open the ball valve, shown in Figure 2, very slowly to depressurize the hydraulic cylinder. Note that this may be loud. Turn the valve until the handle is parallel with the pipe.
+3. Press the red power button on the Wavemaker water pump on/off shown in Figure 1.
+4. Switch off the Wavemaker hydraulic pump disconnect shown in Figure 1.
