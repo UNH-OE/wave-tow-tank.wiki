@@ -37,6 +37,6 @@ Please report any bugs or feature requests at https://github.com/petebachant/Mak
 ## Shutting everything down
 
 1. Stop and close any open wavemaking software.
-2. Open the ball valve, shown in Figure 2, very slowly to depressurize the hydraulic cylinder. Note that this may be loud. Turn the valve until the handle is parallel with the pipe.
+2. Open the ball valve, shown in Figure 2, very slowly to depressurize the hydraulic cylinder. Note that this may be loud. 
 3. Press the red power button on the Wavemaker water pump on/off shown in Figure 1.
 4. Switch off the Wavemaker hydraulic pump disconnect shown in Figure 1.
