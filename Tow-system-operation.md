@@ -36,6 +36,8 @@ Basic operation of the tow system can be achieved using the [_Tow_](https://gith
 3. Once connected, the main window will be shown, as in Figure 3. The axis can be enabled by clicking the "Enable" button.
 <img width="70" height="81" alt="Tow software" src="https://github.com/user-attachments/assets/e7de7322-e644-4141-8da6-edb438da36ff" />
 <img width="287" height="172" alt="spiiplus running" src="https://github.com/user-attachments/assets/ebbcfe31-60da-4fdc-a2ac-bfb771bc840a" />
+<img width="307" height="333" alt="initial login" src="https://github.com/user-attachments/assets/28aa9c35-3d5c-44de-9305-af7ba043cb03" />
+<img width="307" height="332" alt="enabled" src="https://github.com/user-attachments/assets/2b7deb78-9849-4545-8d14-35cb19e42937" />
 
 ### Homing
 
@@ -43,12 +45,18 @@ Point-to-point moves in absolute coordinates are disabled until the axis has bee
 
 <img width="319" height="342" alt="homing menu" src="https://github.com/user-attachments/assets/32f91249-ce08-4285-a308-6ec38b91a24b" />
 
+Once the carriage has been homed, all motion will be enabled.
+
+<img width="306" height="330" alt="running" src="https://github.com/user-attachments/assets/5640b863-7092-4cdc-98fe-ac54d7966d66" />
+
 ### Point-to-point motion
 
 <img src="http://i.imgur.com/WNRXW2q.png" align="right" >
 
-Point-to-point moves can be executed in either relative or absolute coordinates. Note that moves in absolute coordinates require the axis to be homed. See section above for homing routine execution. To execute a point-to-point move, type the desired target position, velocity, and acceleration/deceleration into the corresponding boxes, then press "GO". The "Halt" button will stop motion at the specified deceleration, whereas the emergency stop buttons will stop motion at maximum deceleration.
+Point-to-point moves can be executed in either relative* or absolute** coordinates. Note that moves in absolute coordinates require the axis to be homed. See section above for homing routine execution. To execute a point-to-point move, type the desired target position, velocity, and acceleration/deceleration into the corresponding boxes, then press "GO". The "Halt" button will stop motion at the specified deceleration, whereas the emergency stop buttons will stop motion at maximum deceleration.
 
+*Relative coordinates will move the carriage the specified distance from the current location. 
+**Absolute coordinates will move the carriage to the specified location in reference to the home zero position. 
 
 ### Shortcuts
 
