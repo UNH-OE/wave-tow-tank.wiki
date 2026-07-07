@@ -32,7 +32,7 @@ This section provides instructions on operating the tow carriage motion system. 
 Basic operation of the tow system can be achieved using the [_Tow_](https://github.com/petebachant/Tow) application. _Tow_ is a simple user interface for executing point-to-point and jog motion of the tow carriage. To get started:
 
 1. Log on to the Tow Tank PC up on the control platform using the ".\Wave" account. The password is near the computer.
-2. Launch the _Tow_ app by clicking the icon on the taskbar (Figure 3). The app will automatically attempt to connect to the controller. If the attempt is unsuccessful, make sure the controller is powered-on, and the SPiiPlus User Mode Driver (Figure 4) is running in the system tray.
+2. Launch the _Tow_ app by clicking the icon on the taskbar (Figure 3). The app will automatically attempt to connect to the controller. If the attempt is unsuccessful, make sure the controller is powered-on, and the SPiiPlus User Mode Driver (Figure 4) is running in the system tray. It can take a few minutes for the SPiiPlus User Mode Driver to activate, especially if the computer was off.
 3. Once connected, the main window will be shown, as in Figure 5. The axis can be enabled by clicking the "Enable" button, as shown in Figure 6. Please note, this only allows jogging motion until the carriage is homed.
 
 <img width="70" height="81" alt="Tow software" src="https://github.com/user-attachments/assets/e7de7322-e644-4141-8da6-edb438da36ff" />
