@@ -38,6 +38,8 @@ Basic operation of the tow system can be achieved using the [_Tow_](https://gith
 
 ### Homing
 
+<img width="319" height="342" alt="homing menu" src="https://github.com/user-attachments/assets/32f91249-ce08-4285-a308-6ec38b91a24b" />
+
 Point-to-point moves in absolute coordinates are disabled until the axis has been homed, a process where the carriage moves until it contacts the negative (beach side) limit switch, then zeros its reference position. The homing routine can be called by selecting "Run Homing" from the "Homing" menu.
 
 
