@@ -55,7 +55,8 @@ Once the carriage has been homed, all motion will be enabled.
 
 Point-to-point moves can be executed in either relative* or absolute** coordinates. Note that moves in absolute coordinates require the axis to be homed. See section above for homing routine execution. To execute a point-to-point move, type the desired target position, velocity, and acceleration/deceleration into the corresponding boxes, then press "GO". The "Halt" button will stop motion at the specified deceleration, whereas the emergency stop buttons will stop motion at maximum deceleration.
 
-*Relative coordinates will move the carriage the specified distance from the current location. 
+*Relative coordinates will move the carriage the specified distance from the current location.
+ 
 **Absolute coordinates will move the carriage to the specified location in reference to the home zero position. 
 
 ### Shortcuts
@@ -67,6 +68,7 @@ There are three shortcut buttons for executing point-to-point moves to common ta
 
 The axis can be jogged at low speed directly from the application via the left and right-arrow buttons on the main toolbar. The jog pendant, located on the carriage, can be activated/deactivated by pressing the "Pendant" button. Note: a quick double-press of a jog button will latch the jog motion. It can be unlatched by pressing either jog button.
 
+<img width="164" height="40" alt="jog mode" src="https://github.com/user-attachments/assets/fee3aa79-e495-473b-8078-a95ca72d3943" />
 
 ## Shutdown procedure
 
