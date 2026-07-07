@@ -11,11 +11,15 @@ The following is a quick step-by-step guide to getting the wavemaker system powe
 
 1. The beach needs to be in the water before the operation of the wavemaker. See [[beach operation]] for more details.
 2. Turn on the Wavemaker hydraulic pump disconnect (_TODO: these should be labeled_), then press the black button on the Wavemaker water pump on/off switch, shown in Figure 1. This should start the hydraulic motor that operates the wave maker.
-3. Turn the pressure release valve, shown in Figure 2, counterclockwise very slowly until it is 90 degrees to the pipe. This valve is located above the hydraulic motor located behind the wave maker.
+3. Turn the pressure release valve, shown in Figure 2, counterclockwise very slowly until it is 90 degrees to the pipe. This valve is located above the hydraulic motor located behind the wave maker. Please be cautious of the spinning motor, shown in Figure 3, when turning the valve.
 
 <img width="513" height="340" alt="hydraulic handle cropped" src="https://github.com/user-attachments/assets/0afafb6b-8f17-45e8-b37b-fa6d9e9896de" />
 
 **Figure 2:** Pressure Release Valve for Hydraulic System
+
+<img width="3072" height="4080" alt="spinning part" src="https://github.com/user-attachments/assets/58a73f94-14de-46ec-93da-f013de854957" />
+
+**Figure 3:** Spinning Motor Piece
 
 ## Using the _MakeWaves_ application
 
